@@ -1,8 +1,8 @@
-# Social Housing Demand and Supply Across England  Councils
+# Social Housing Demand and Supply Across English Councils
 
 Analysis of social housing waiting lists, housing supply, population and homelessness across all 296 local authorities in England (2020–2025), using **MySQL** and **Power BI**.
 
-!\[Housing Overview](images/page1\_overview.png)
+![Housing Overview](images/page1_overview.png)
 
 ## Business problem
 
@@ -14,46 +14,50 @@ Use public data to find the gaps between social housing demand and supply across
 
 ## Analytical questions
 
-|#|Question|Visual|SQL|
-|-|-|-|-|
-|1|Which councils have the highest waiting lists?|Bar chart|[q1](sql/q1_top_waiting_lists.sql)|
-|2|How has demand changed over five years?|Line chart|[q2](sql/q2_demand_change_5_years.sql)|
-|3|Which councils have the largest demand–supply gap?|Comparison chart|[q3](sql/q3_demand_supply_gap.sql)|
-|4|Are councils delivering enough affordable homes relative to demand?|Scatter plot|[q4](sql/q4_supply_relative_to_demand.sql)|
-|5|Which regions face the greatest housing pressure?|Map|[q5](sql/q5_regional_pressure.sql)|
-|6|Is homelessness rising alongside demand?|Trend comparison|[q6](sql/q6_homelessness_vs_demand.sql)|
+| # | Question | Visual | SQL |
+|---|---|---|---|
+| 1 | Which councils have the highest waiting lists? | Bar chart | [q1](sql/q1_top_waiting_lists.sql) |
+| 2 | How has demand changed over five years? | Line chart | [q2](sql/q2_demand_change_5_years.sql) |
+| 3 | Which councils have the largest demand–supply gap? | Comparison chart | [q3](sql/q3_demand_supply_gap.sql) |
+| 4 | Are councils delivering enough affordable homes relative to demand? | Scatter plot | [q4](sql/q4_supply_relative_to_demand.sql) |
+| 5 | Which regions face the greatest housing pressure? | Map | [q5](sql/q5_regional_pressure.sql) |
+| 6 | Is homelessness rising alongside demand? | Trend comparison | [q6](sql/q6_homelessness_vs_demand.sql) |
 
 ## Data sources
 
-|Dataset|Source|Used for|
-|-|-|-|
-|Live Table 600 (LAHS)|[MHCLG – rents, lettings and tenancies](https://www.gov.uk/government/statistical-data-sets/live-tables-on-rents-lettings-and-tenancies)|Households on waiting lists|
-|Live Table 100|[MHCLG – dwelling stock](https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants)|Council and housing association stock|
-|Live Table 1011 / open data|[MHCLG – affordable housing supply](https://www.gov.uk/government/statistical-data-sets/live-tables-on-affordable-housing-supply)|Affordable homes completed|
-|Mid-year population estimates|[ONS](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/estimatesofthepopulationforenglandandwales)|Population|
-|Statutory homelessness detailed LA tables|[MHCLG – homelessness](https://www.gov.uk/government/statistical-data-sets/live-tables-on-homelessness)|Homelessness assessments and temporary accommodation|
+| Dataset | Source | Used for |
+|---|---|---|
+| Live Table 600 (LAHS) | [MHCLG – rents, lettings and tenancies](https://www.gov.uk/government/statistical-data-sets/live-tables-on-rents-lettings-and-tenancies) | Households on waiting lists |
+| Live Table 100 | [MHCLG – dwelling stock](https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants) | Council and housing association stock |
+| Live Table 1011 / open data | [MHCLG – affordable housing supply](https://www.gov.uk/government/statistical-data-sets/live-tables-on-affordable-housing-supply) | Affordable homes completed |
+| Mid-year population estimates | [ONS](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/estimatesofthepopulationforenglandandwales) | Population |
+| Statutory homelessness detailed LA tables | [MHCLG – homelessness](https://www.gov.uk/government/statistical-data-sets/live-tables-on-homelessness) | Homelessness assessments and temporary accommodation |
 
-See [DATA\_NOTES.md](DATA_NOTES.md) for full details of files, cleaning and gaps.
+See [DATA_NOTES.md](DATA_NOTES.md) for full details of files, cleaning and gaps.
 
 ## Tools
 
-* **Python (pandas)**: cleaning raw GOV.UK/ONS spreadsheets into long-format CSVs ([scripts/clean\_data.py](scripts/clean_data.py))
-* **MySQL**: star schema, data import, analytical queries (joins, CTEs, window functions `LAG` / `FIRST\\\_VALUE`, aggregation) and a reporting view
-* **Power BI**: data model, DAX measures and a 4-page interactive dashboard
+- **Python (pandas)**: cleaning raw GOV.UK/ONS spreadsheets into long-format CSVs ([scripts/clean_data.py](scripts/clean_data.py))
+- **MySQL**: star schema, data import, analytical queries (joins, CTEs, window functions `LAG` / `FIRST_VALUE`, aggregation) and a reporting view
+- **Power BI**: data model, DAX measures and a 5-page interactive dashboard
 
 ## Method
 
-1. **Clean**: removed headers, notes and totals; converted suppressed markers (`..`, `\\\[x]`) to blanks; mapped old council codes to 2025 boundaries (e.g. Cumbria, North Yorkshire, Somerset mergers); reshaped to one row per council per year, joined on ONS `la\\\_code`.
-2. **SQL**: created a star schema (`dim\\\_local\\\_authority` + 5 fact tables), loaded the data, wrote one query per question, and built `vw\\\_housing\\\_pressure`, which joins everything and calculates rates (waiting per 1,000 people, homes delivered per 100 waiting, year-on-year change).
-3. **Power BI**: loaded the view output, added a year dimension, relationships and DAX measures (totals, rates, YoY %), and built four pages: Overview, Demand, Supply and Pressure.
+1. **Clean**: removed headers, notes and totals; converted suppressed markers (`..`, `[x]`) to blanks; mapped old council codes to 2025 boundaries (e.g. Cumbria, North Yorkshire, Somerset mergers); reshaped to one row per council per year, joined on ONS `la_code`.
+2. **SQL**: created a star schema (`dim_local_authority` + 5 fact tables), loaded the data, wrote one query per question, and built `vw_housing_pressure`, which joins everything and calculates rates (waiting per 1,000 people, homes delivered per 100 waiting, year-on-year change).
+3. **Power BI**: loaded the view output, added a year dimension, relationships and DAX measures (totals, rates, YoY %), and built five pages: Overview, Demand, Supply, Pressure, and Key findings, with year, region and council type filters.
 
 ## Dashboard
 
-|Housing Overview|Housing Demand|
-|-|-|
-|(images/page1\_overview.png)|(images/page2\_demand.png)|
-|**Housing Supply**|**Housing Pressure**|
-|(images/page3\_supply.png)|(images/page4\_pressure.png)|
+| Housing Overview | Housing Demand |
+|---|---|
+| ![Housing Overview](images/page1_overview.png) | ![Housing Demand](images/page2_demand.png) |
+| **Housing Supply** | **Housing Pressure** |
+| ![Housing Supply](images/page3_supply.png) | ![Housing Pressure](images/page4_pressure.png) |
+
+**Key findings and recommendations page**
+
+![Key findings](images/page5_findings.png)
 
 ## Key findings
 
@@ -71,11 +75,11 @@ See [DATA\_NOTES.md](DATA_NOTES.md) for full details of files, cleaning and gaps
 
 ## Limitations
 
-* Each council sets its own rules for who can join its housing register, so waiting list sizes are not strictly comparable between councils.
-* Sudden drops (e.g. Walsall in 2024) often reflect register reviews rather than reduced need.
-* Some councils did not submit homelessness returns in some years, so totals (especially London's temporary accommodation) are understated.
-* Telford and Wrekin has had no housing register since 2021, so it shows 0.
-* Stock figures are MHCLG estimates and are rounded.
+- Each council sets its own rules for who can join its housing register, so waiting list sizes are not strictly comparable between councils.
+- Sudden drops (e.g. Walsall in 2024) often reflect register reviews rather than reduced need.
+- Some councils did not submit homelessness returns in some years, so totals (especially London's temporary accommodation) are understated.
+- Telford and Wrekin has had no housing register since 2021, so it shows 0.
+- Stock figures are MHCLG estimates and are rounded.
 
 ## Repository structure
 
@@ -84,14 +88,13 @@ data/raw/        original downloads (unedited)
 data/clean/      cleaned CSVs used in SQL
 scripts/         Python cleaning script
 sql/             MySQL scripts (00–03 setup, q1–q6 analysis)
-powerbi/         housing\\\_dashboard.pbix
+Powerbi/         housing_dashboard.pbix
 images/          dashboard screenshots
-
+```
 
 ## How to reproduce
 
-1. Run `sql/00\\\_create\\\_database.sql` and `sql/01\\\_create\\\_tables.sql` in MySQL Workbench.
-2. Run `sql/02\\\_import\\\_data\\\_no\\\_files.sql` to load the data.
-3. Run `sql/03\\\_vw\\\_housing\\\_pressure.sql`, then the `q1`–`q6` queries.
-4. Open `powerbi/housing\\\_dashboard.pbix` in Power BI Desktop.
-
+1. Run `sql/00_create_database.sql` and `sql/01_create_tables.sql` in MySQL Workbench.
+2. Run `sql/02_import_data_no_files.sql` to load the data.
+3. Run `sql/03_vw_housing_pressure.sql`, then the `q1`–`q6` queries.
+4. Open `Powerbi/housing_dashboard.pbix` in Power BI Desktop.
