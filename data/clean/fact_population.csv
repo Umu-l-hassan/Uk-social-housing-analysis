@@ -1,0 +1,2073 @@
+la_code,la_name,region_name,year,population
+E06000001,Hartlepool,North East,2019,92401
+E06000001,Hartlepool,North East,2020,92202
+E06000001,Hartlepool,North East,2021,92575
+E06000001,Hartlepool,North East,2022,94058
+E06000001,Hartlepool,North East,2023,95717
+E06000001,Hartlepool,North East,2024,97868
+E06000001,Hartlepool,North East,2025,99656
+E06000002,Middlesbrough,North East,2019,142134
+E06000002,Middlesbrough,North East,2020,142459
+E06000002,Middlesbrough,North East,2021,143943
+E06000002,Middlesbrough,North East,2022,149095
+E06000002,Middlesbrough,North East,2023,153186
+E06000002,Middlesbrough,North East,2024,154700
+E06000002,Middlesbrough,North East,2025,152795
+E06000003,Redcar and Cleveland,North East,2019,136699
+E06000003,Redcar and Cleveland,North East,2020,136571
+E06000003,Redcar and Cleveland,North East,2021,136605
+E06000003,Redcar and Cleveland,North East,2022,137087
+E06000003,Redcar and Cleveland,North East,2023,137810
+E06000003,Redcar and Cleveland,North East,2024,138788
+E06000003,Redcar and Cleveland,North East,2025,139541
+E06000004,Stockton-on-Tees,North East,2019,196860
+E06000004,Stockton-on-Tees,North East,2020,196388
+E06000004,Stockton-on-Tees,North East,2021,197032
+E06000004,Stockton-on-Tees,North East,2022,200573
+E06000004,Stockton-on-Tees,North East,2023,203361
+E06000004,Stockton-on-Tees,North East,2024,206018
+E06000004,Stockton-on-Tees,North East,2025,207158
+E06000005,Darlington,North East,2019,106532
+E06000005,Darlington,North East,2020,106827
+E06000005,Darlington,North East,2021,108210
+E06000005,Darlington,North East,2022,109364
+E06000005,Darlington,North East,2023,110776
+E06000005,Darlington,North East,2024,112150
+E06000005,Darlington,North East,2025,113402
+E06000006,Halton,North West,2019,128456
+E06000006,Halton,North West,2020,128508
+E06000006,Halton,North West,2021,128570
+E06000006,Halton,North West,2022,129362
+E06000006,Halton,North West,2023,130202
+E06000006,Halton,North West,2024,131247
+E06000006,Halton,North West,2025,131912
+E06000007,Warrington,North West,2019,212245
+E06000007,Warrington,North West,2020,211627
+E06000007,Warrington,North West,2021,211182
+E06000007,Warrington,North West,2022,211546
+E06000007,Warrington,North West,2023,213242
+E06000007,Warrington,North West,2024,214640
+E06000007,Warrington,North West,2025,215425
+E06000008,Blackburn with Darwen,North West,2019,154066
+E06000008,Blackburn with Darwen,North West,2020,154564
+E06000008,Blackburn with Darwen,North West,2021,154954
+E06000008,Blackburn with Darwen,North West,2022,155987
+E06000008,Blackburn with Darwen,North West,2023,158543
+E06000008,Blackburn with Darwen,North West,2024,161618
+E06000008,Blackburn with Darwen,North West,2025,163801
+E06000009,Blackpool,North West,2019,142407
+E06000009,Blackpool,North West,2020,141560
+E06000009,Blackpool,North West,2021,140976
+E06000009,Blackpool,North West,2022,141442
+E06000009,Blackpool,North West,2023,142525
+E06000009,Blackpool,North West,2024,143353
+E06000009,Blackpool,North West,2025,143492
+E06000010,Kingston upon Hull,Yorkshire and The Humber,2019,268749
+E06000010,Kingston upon Hull,Yorkshire and The Humber,2020,267591
+E06000010,Kingston upon Hull,Yorkshire and The Humber,2021,266516
+E06000010,Kingston upon Hull,Yorkshire and The Humber,2022,269026
+E06000010,Kingston upon Hull,Yorkshire and The Humber,2023,273245
+E06000010,Kingston upon Hull,Yorkshire and The Humber,2024,274727
+E06000010,Kingston upon Hull,Yorkshire and The Humber,2025,273257
+E06000011,East Riding of Yorkshire,Yorkshire and The Humber,2019,338944
+E06000011,East Riding of Yorkshire,Yorkshire and The Humber,2020,341050
+E06000011,East Riding of Yorkshire,Yorkshire and The Humber,2021,343145
+E06000011,East Riding of Yorkshire,Yorkshire and The Humber,2022,346506
+E06000011,East Riding of Yorkshire,Yorkshire and The Humber,2023,351030
+E06000011,East Riding of Yorkshire,Yorkshire and The Humber,2024,355378
+E06000011,East Riding of Yorkshire,Yorkshire and The Humber,2025,360334
+E06000012,North East Lincolnshire,Yorkshire and The Humber,2019,157957
+E06000012,North East Lincolnshire,Yorkshire and The Humber,2020,157313
+E06000012,North East Lincolnshire,Yorkshire and The Humber,2021,157188
+E06000012,North East Lincolnshire,Yorkshire and The Humber,2022,157860
+E06000012,North East Lincolnshire,Yorkshire and The Humber,2023,158691
+E06000012,North East Lincolnshire,Yorkshire and The Humber,2024,159738
+E06000012,North East Lincolnshire,Yorkshire and The Humber,2025,160101
+E06000013,North Lincolnshire,Yorkshire and The Humber,2019,170283
+E06000013,North Lincolnshire,Yorkshire and The Humber,2020,170034
+E06000013,North Lincolnshire,Yorkshire and The Humber,2021,169929
+E06000013,North Lincolnshire,Yorkshire and The Humber,2022,170245
+E06000013,North Lincolnshire,Yorkshire and The Humber,2023,170649
+E06000013,North Lincolnshire,Yorkshire and The Humber,2024,171424
+E06000013,North Lincolnshire,Yorkshire and The Humber,2025,171421
+E06000014,York,Yorkshire and The Humber,2019,203877
+E06000014,York,Yorkshire and The Humber,2020,202169
+E06000014,York,Yorkshire and The Humber,2021,201851
+E06000014,York,Yorkshire and The Humber,2022,204513
+E06000014,York,Yorkshire and The Humber,2023,206239
+E06000014,York,Yorkshire and The Humber,2024,208237
+E06000014,York,Yorkshire and The Humber,2025,209118
+E06000015,Derby,East Midlands,2019,263014
+E06000015,Derby,East Midlands,2020,261999
+E06000015,Derby,East Midlands,2021,261260
+E06000015,Derby,East Midlands,2022,264414
+E06000015,Derby,East Midlands,2023,269643
+E06000015,Derby,East Midlands,2024,273656
+E06000015,Derby,East Midlands,2025,275344
+E06000016,Leicester,East Midlands,2019,369776
+E06000016,Leicester,East Midlands,2020,368922
+E06000016,Leicester,East Midlands,2021,366940
+E06000016,Leicester,East Midlands,2022,373297
+E06000016,Leicester,East Midlands,2023,382934
+E06000016,Leicester,East Midlands,2024,386755
+E06000016,Leicester,East Midlands,2025,383116
+E06000017,Rutland,East Midlands,2019,40175
+E06000017,Rutland,East Midlands,2020,40633
+E06000017,Rutland,East Midlands,2021,41342
+E06000017,Rutland,East Midlands,2022,41135
+E06000017,Rutland,East Midlands,2023,40765
+E06000017,Rutland,East Midlands,2024,41382
+E06000017,Rutland,East Midlands,2025,41629
+E06000018,Nottingham,East Midlands,2019,323160
+E06000018,Nottingham,East Midlands,2020,322822
+E06000018,Nottingham,East Midlands,2021,319978
+E06000018,Nottingham,East Midlands,2022,326632
+E06000018,Nottingham,East Midlands,2023,327193
+E06000018,Nottingham,East Midlands,2024,330561
+E06000018,Nottingham,East Midlands,2025,325765
+E06000019,Herefordshire,West Midlands,2019,186373
+E06000019,Herefordshire,West Midlands,2020,185886
+E06000019,Herefordshire,West Midlands,2021,187522
+E06000019,Herefordshire,West Midlands,2022,188873
+E06000019,Herefordshire,West Midlands,2023,190940
+E06000019,Herefordshire,West Midlands,2024,192067
+E06000019,Herefordshire,West Midlands,2025,192539
+E06000020,Telford and Wrekin,West Midlands,2019,182081
+E06000020,Telford and Wrekin,West Midlands,2020,183483
+E06000020,Telford and Wrekin,West Midlands,2021,185857
+E06000020,Telford and Wrekin,West Midlands,2022,188960
+E06000020,Telford and Wrekin,West Midlands,2023,192358
+E06000020,Telford and Wrekin,West Midlands,2024,196090
+E06000020,Telford and Wrekin,West Midlands,2025,199378
+E06000021,Stoke-on-Trent,West Midlands,2019,259181
+E06000021,Stoke-on-Trent,West Midlands,2020,258866
+E06000021,Stoke-on-Trent,West Midlands,2021,258102
+E06000021,Stoke-on-Trent,West Midlands,2022,260709
+E06000021,Stoke-on-Trent,West Midlands,2023,265750
+E06000021,Stoke-on-Trent,West Midlands,2024,270010
+E06000021,Stoke-on-Trent,West Midlands,2025,272282
+E06000022,Bath and North East Somerset,South West,2019,190176
+E06000022,Bath and North East Somerset,South West,2020,191974
+E06000022,Bath and North East Somerset,South West,2021,192419
+E06000022,Bath and North East Somerset,South West,2022,195748
+E06000022,Bath and North East Somerset,South West,2023,198945
+E06000022,Bath and North East Somerset,South West,2024,200539
+E06000022,Bath and North East Somerset,South West,2025,200898
+E06000023,Bristol,South West,2019,469920
+E06000023,Bristol,South West,2020,471851
+E06000023,Bristol,South West,2021,471285
+E06000023,Bristol,South West,2022,479802
+E06000023,Bristol,South West,2023,486729
+E06000023,Bristol,South West,2024,494225
+E06000023,Bristol,South West,2025,495260
+E06000024,North Somerset,South West,2019,215540
+E06000024,North Somerset,South West,2020,215850
+E06000024,North Somerset,South West,2021,217385
+E06000024,North Somerset,South West,2022,219054
+E06000024,North Somerset,South West,2023,222108
+E06000024,North Somerset,South West,2024,224667
+E06000024,North Somerset,South West,2025,227160
+E06000025,South Gloucestershire,South West,2019,284563
+E06000025,South Gloucestershire,South West,2020,287182
+E06000025,South Gloucestershire,South West,2021,290886
+E06000025,South Gloucestershire,South West,2022,295327
+E06000025,South Gloucestershire,South West,2023,300441
+E06000025,South Gloucestershire,South West,2024,305766
+E06000025,South Gloucestershire,South West,2025,308787
+E06000026,Plymouth,South West,2019,265041
+E06000026,Plymouth,South West,2020,264830
+E06000026,Plymouth,South West,2021,264768
+E06000026,Plymouth,South West,2022,267574
+E06000026,Plymouth,South West,2023,270641
+E06000026,Plymouth,South West,2024,271904
+E06000026,Plymouth,South West,2025,271361
+E06000027,Torbay,South West,2019,138754
+E06000027,Torbay,South West,2020,138695
+E06000027,Torbay,South West,2021,139440
+E06000027,Torbay,South West,2022,139406
+E06000027,Torbay,South West,2023,139734
+E06000027,Torbay,South West,2024,139862
+E06000027,Torbay,South West,2025,139486
+E06000030,Swindon,South West,2019,231934
+E06000030,Swindon,South West,2020,232574
+E06000030,Swindon,South West,2021,233760
+E06000030,Swindon,South West,2022,236108
+E06000030,Swindon,South West,2023,240013
+E06000030,Swindon,South West,2024,243324
+E06000030,Swindon,South West,2025,245286
+E06000031,Peterborough,East of England,2019,213026
+E06000031,Peterborough,East of England,2020,213718
+E06000031,Peterborough,East of England,2021,216470
+E06000031,Peterborough,East of England,2022,218712
+E06000031,Peterborough,East of England,2023,221822
+E06000031,Peterborough,East of England,2024,224152
+E06000031,Peterborough,East of England,2025,224757
+E06000032,Luton,East of England,2019,223106
+E06000032,Luton,East of England,2020,224132
+E06000032,Luton,East of England,2021,224958
+E06000032,Luton,East of England,2022,227839
+E06000032,Luton,East of England,2023,233813
+E06000032,Luton,East of England,2024,238047
+E06000032,Luton,East of England,2025,236380
+E06000033,Southend-on-Sea,East of England,2019,182115
+E06000033,Southend-on-Sea,East of England,2020,181276
+E06000033,Southend-on-Sea,East of England,2021,180655
+E06000033,Southend-on-Sea,East of England,2022,180685
+E06000033,Southend-on-Sea,East of England,2023,182327
+E06000033,Southend-on-Sea,East of England,2024,184503
+E06000033,Southend-on-Sea,East of England,2025,185214
+E06000034,Thurrock,East of England,2019,174924
+E06000034,Thurrock,East of England,2020,175803
+E06000034,Thurrock,East of England,2021,175933
+E06000034,Thurrock,East of England,2022,177098
+E06000034,Thurrock,East of England,2023,179372
+E06000034,Thurrock,East of England,2024,181287
+E06000034,Thurrock,East of England,2025,181664
+E06000035,Medway,South East,2019,279852
+E06000035,Medway,South East,2020,280364
+E06000035,Medway,South East,2021,279903
+E06000035,Medway,South East,2022,282849
+E06000035,Medway,South East,2023,287701
+E06000035,Medway,South East,2024,291691
+E06000035,Medway,South East,2025,292697
+E06000036,Bracknell Forest,South East,2019,121660
+E06000036,Bracknell Forest,South East,2020,123188
+E06000036,Bracknell Forest,South East,2021,125195
+E06000036,Bracknell Forest,South East,2022,127130
+E06000036,Bracknell Forest,South East,2023,128972
+E06000036,Bracknell Forest,South East,2024,130502
+E06000036,Bracknell Forest,South East,2025,132145
+E06000037,West Berkshire,South East,2019,160883
+E06000037,West Berkshire,South East,2020,161026
+E06000037,West Berkshire,South East,2021,161864
+E06000037,West Berkshire,South East,2022,162376
+E06000037,West Berkshire,South East,2023,164121
+E06000037,West Berkshire,South East,2024,164918
+E06000037,West Berkshire,South East,2025,165523
+E06000038,Reading,South East,2019,174288
+E06000038,Reading,South East,2020,173879
+E06000038,Reading,South East,2021,173371
+E06000038,Reading,South East,2022,176479
+E06000038,Reading,South East,2023,180350
+E06000038,Reading,South East,2024,182809
+E06000038,Reading,South East,2025,183762
+E06000039,Slough,South East,2019,157632
+E06000039,Slough,South East,2020,158281
+E06000039,Slough,South East,2021,158448
+E06000039,Slough,South East,2022,159765
+E06000039,Slough,South East,2023,163608
+E06000039,Slough,South East,2024,166739
+E06000039,Slough,South East,2025,167450
+E06000040,Windsor and Maidenhead,South East,2019,153893
+E06000040,Windsor and Maidenhead,South East,2020,153991
+E06000040,Windsor and Maidenhead,South East,2021,153922
+E06000040,Windsor and Maidenhead,South East,2022,155140
+E06000040,Windsor and Maidenhead,South East,2023,157220
+E06000040,Windsor and Maidenhead,South East,2024,158760
+E06000040,Windsor and Maidenhead,South East,2025,159776
+E06000041,Wokingham,South East,2019,171789
+E06000041,Wokingham,South East,2020,174708
+E06000041,Wokingham,South East,2021,178231
+E06000041,Wokingham,South East,2022,181466
+E06000041,Wokingham,South East,2023,185044
+E06000041,Wokingham,South East,2024,187433
+E06000041,Wokingham,South East,2025,189024
+E06000042,Milton Keynes,South East,2019,281434
+E06000042,Milton Keynes,South East,2020,283707
+E06000042,Milton Keynes,South East,2021,288312
+E06000042,Milton Keynes,South East,2022,292805
+E06000042,Milton Keynes,South East,2023,300323
+E06000042,Milton Keynes,South East,2024,305806
+E06000042,Milton Keynes,South East,2025,308866
+E06000043,Brighton and Hove,South East,2019,279920
+E06000043,Brighton and Hove,South East,2020,278496
+E06000043,Brighton and Hove,South East,2021,276454
+E06000043,Brighton and Hove,South East,2022,278709
+E06000043,Brighton and Hove,South East,2023,282366
+E06000043,Brighton and Hove,South East,2024,285063
+E06000043,Brighton and Hove,South East,2025,284170
+E06000044,Portsmouth,South East,2019,210412
+E06000044,Portsmouth,South East,2020,209142
+E06000044,Portsmouth,South East,2021,207119
+E06000044,Portsmouth,South East,2022,209614
+E06000044,Portsmouth,South East,2023,213939
+E06000044,Portsmouth,South East,2024,212936
+E06000044,Portsmouth,South East,2025,211475
+E06000045,Southampton,South East,2019,249428
+E06000045,Southampton,South East,2020,248679
+E06000045,Southampton,South East,2021,247672
+E06000045,Southampton,South East,2022,252949
+E06000045,Southampton,South East,2023,258617
+E06000045,Southampton,South East,2024,260604
+E06000045,Southampton,South East,2025,259230
+E06000046,Isle of Wight,South East,2019,141764
+E06000046,Isle of Wight,South East,2020,140915
+E06000046,Isle of Wight,South East,2021,140885
+E06000046,Isle of Wight,South East,2022,140682
+E06000046,Isle of Wight,South East,2023,141169
+E06000046,Isle of Wight,South East,2024,141356
+E06000046,Isle of Wight,South East,2025,140777
+E06000047,County Durham,North East,2019,518562
+E06000047,County Durham,North East,2020,519204
+E06000047,County Durham,North East,2021,521447
+E06000047,County Durham,North East,2022,527377
+E06000047,County Durham,North East,2023,533311
+E06000047,County Durham,North East,2024,536793
+E06000047,County Durham,North East,2025,539146
+E06000049,Cheshire East,North West,2019,390556
+E06000049,Cheshire East,North West,2020,393203
+E06000049,Cheshire East,North West,2021,400474
+E06000049,Cheshire East,North West,2022,406971
+E06000049,Cheshire East,North West,2023,414906
+E06000049,Cheshire East,North West,2024,420472
+E06000049,Cheshire East,North West,2025,425459
+E06000050,Cheshire West and Chester,North West,2019,353362
+E06000050,Cheshire West and Chester,North West,2020,354738
+E06000050,Cheshire West and Chester,North West,2021,357730
+E06000050,Cheshire West and Chester,North West,2022,361841
+E06000050,Cheshire West and Chester,North West,2023,366508
+E06000050,Cheshire West and Chester,North West,2024,370951
+E06000050,Cheshire West and Chester,North West,2025,373951
+E06000051,Shropshire,West Midlands,2019,319729
+E06000051,Shropshire,West Midlands,2020,321054
+E06000051,Shropshire,West Midlands,2021,324669
+E06000051,Shropshire,West Midlands,2022,327098
+E06000051,Shropshire,West Midlands,2023,329211
+E06000051,Shropshire,West Midlands,2024,331751
+E06000051,Shropshire,West Midlands,2025,333162
+E06000052,Cornwall,South West,2019,563695
+E06000052,Cornwall,South West,2020,565045
+E06000052,Cornwall,South West,2021,571948
+E06000052,Cornwall,South West,2022,575248
+E06000052,Cornwall,South West,2023,578961
+E06000052,Cornwall,South West,2024,582205
+E06000052,Cornwall,South West,2025,584782
+E06000053,Isles of Scilly,South West,2019,2098
+E06000053,Isles of Scilly,South West,2020,2030
+E06000053,Isles of Scilly,South West,2021,2271
+E06000053,Isles of Scilly,South West,2022,2352
+E06000053,Isles of Scilly,South West,2023,2465
+E06000053,Isles of Scilly,South West,2024,2383
+E06000053,Isles of Scilly,South West,2025,2299
+E06000054,Wiltshire,South West,2019,502985
+E06000054,Wiltshire,South West,2020,507047
+E06000054,Wiltshire,South West,2021,513240
+E06000054,Wiltshire,South West,2022,515957
+E06000054,Wiltshire,South West,2023,519941
+E06000054,Wiltshire,South West,2024,524001
+E06000054,Wiltshire,South West,2025,526392
+E06000055,Bedford,East of England,2019,180651
+E06000055,Bedford,East of England,2020,182346
+E06000055,Bedford,East of England,2021,185796
+E06000055,Bedford,East of England,2022,187805
+E06000055,Bedford,East of England,2023,191452
+E06000055,Bedford,East of England,2024,194881
+E06000055,Bedford,East of England,2025,196398
+E06000056,Central Bedfordshire,East of England,2019,284688
+E06000056,Central Bedfordshire,East of England,2020,289105
+E06000056,Central Bedfordshire,East of England,2021,295651
+E06000056,Central Bedfordshire,East of England,2022,302158
+E06000056,Central Bedfordshire,East of England,2023,309755
+E06000056,Central Bedfordshire,East of England,2024,316062
+E06000056,Central Bedfordshire,East of England,2025,321605
+E06000057,Northumberland,North East,2019,318027
+E06000057,Northumberland,North East,2020,318490
+E06000057,Northumberland,North East,2021,321532
+E06000057,Northumberland,North East,2022,324293
+E06000057,Northumberland,North East,2023,327366
+E06000057,Northumberland,North East,2024,330615
+E06000057,Northumberland,North East,2025,333975
+E06000058,"Bournemouth, Christchurch and Poole",South West,2019,400182
+E06000058,"Bournemouth, Christchurch and Poole",South West,2020,399564
+E06000058,"Bournemouth, Christchurch and Poole",South West,2021,400155
+E06000058,"Bournemouth, Christchurch and Poole",South West,2022,403014
+E06000058,"Bournemouth, Christchurch and Poole",South West,2023,406976
+E06000058,"Bournemouth, Christchurch and Poole",South West,2024,408009
+E06000058,"Bournemouth, Christchurch and Poole",South West,2025,405829
+E06000059,Dorset,South West,2019,377699
+E06000059,Dorset,South West,2020,377670
+E06000059,Dorset,South West,2021,381245
+E06000059,Dorset,South West,2022,383191
+E06000059,Dorset,South West,2023,385934
+E06000059,Dorset,South West,2024,389341
+E06000059,Dorset,South West,2025,391036
+E06000060,Buckinghamshire,South East,2019,545859
+E06000060,Buckinghamshire,South East,2020,549066
+E06000060,Buckinghamshire,South East,2021,555161
+E06000060,Buckinghamshire,South East,2022,561173
+E06000060,Buckinghamshire,South East,2023,570039
+E06000060,Buckinghamshire,South East,2024,578432
+E06000060,Buckinghamshire,South East,2025,584296
+E06000061,North Northamptonshire,East Midlands,2019,354848
+E06000061,North Northamptonshire,East Midlands,2020,356437
+E06000061,North Northamptonshire,East Midlands,2021,360418
+E06000061,North Northamptonshire,East Midlands,2022,363723
+E06000061,North Northamptonshire,East Midlands,2023,369219
+E06000061,North Northamptonshire,East Midlands,2024,375336
+E06000061,North Northamptonshire,East Midlands,2025,379569
+E06000062,West Northamptonshire,East Midlands,2019,422168
+E06000062,West Northamptonshire,East Midlands,2020,422559
+E06000062,West Northamptonshire,East Midlands,2021,426707
+E06000062,West Northamptonshire,East Midlands,2022,430756
+E06000062,West Northamptonshire,East Midlands,2023,438462
+E06000062,West Northamptonshire,East Midlands,2024,441277
+E06000062,West Northamptonshire,East Midlands,2025,444218
+E06000063,Cumberland,North West,2019,273009
+E06000063,Cumberland,North West,2020,272444
+E06000063,Cumberland,North West,2021,273788
+E06000063,Cumberland,North West,2022,275274
+E06000063,Cumberland,North West,2023,277799
+E06000063,Cumberland,North West,2024,280014
+E06000063,Cumberland,North West,2025,282343
+E06000064,Westmorland and Furness,North West,2019,226162
+E06000064,Westmorland and Furness,North West,2020,225995
+E06000064,Westmorland and Furness,North West,2021,226941
+E06000064,Westmorland and Furness,North West,2022,227590
+E06000064,Westmorland and Furness,North West,2023,228504
+E06000064,Westmorland and Furness,North West,2024,229821
+E06000064,Westmorland and Furness,North West,2025,231307
+E06000065,North Yorkshire,Yorkshire and The Humber,2019,610660
+E06000065,North Yorkshire,Yorkshire and The Humber,2020,610899
+E06000065,North Yorkshire,Yorkshire and The Humber,2021,618627
+E06000065,North Yorkshire,Yorkshire and The Humber,2022,623520
+E06000065,North Yorkshire,Yorkshire and The Humber,2023,628076
+E06000065,North Yorkshire,Yorkshire and The Humber,2024,633692
+E06000065,North Yorkshire,Yorkshire and The Humber,2025,639133
+E06000066,Somerset,South West,2019,564987
+E06000066,Somerset,South West,2020,566310
+E06000066,Somerset,South West,2021,573100
+E06000066,Somerset,South West,2022,577172
+E06000066,Somerset,South West,2023,583076
+E06000066,Somerset,South West,2024,588173
+E06000066,Somerset,South West,2025,590972
+E07000008,Cambridge,East of England,2019,143153
+E07000008,Cambridge,East of England,2020,143741
+E07000008,Cambridge,East of England,2021,145022
+E07000008,Cambridge,East of England,2022,148886
+E07000008,Cambridge,East of England,2023,150619
+E07000008,Cambridge,East of England,2024,151666
+E07000008,Cambridge,East of England,2025,149872
+E07000009,East Cambridgeshire,East of England,2019,87010
+E07000009,East Cambridgeshire,East of England,2020,86948
+E07000009,East Cambridgeshire,East of England,2021,88125
+E07000009,East Cambridgeshire,East of England,2022,89567
+E07000009,East Cambridgeshire,East of England,2023,91657
+E07000009,East Cambridgeshire,East of England,2024,93197
+E07000009,East Cambridgeshire,East of England,2025,94599
+E07000010,Fenland,East of England,2019,102487
+E07000010,Fenland,East of England,2020,102228
+E07000010,Fenland,East of England,2021,102731
+E07000010,Fenland,East of England,2022,103317
+E07000010,Fenland,East of England,2023,104164
+E07000010,Fenland,East of England,2024,105442
+E07000010,Fenland,East of England,2025,105930
+E07000011,Huntingdonshire,East of England,2019,176968
+E07000011,Huntingdonshire,East of England,2020,177816
+E07000011,Huntingdonshire,East of England,2021,181827
+E07000011,Huntingdonshire,East of England,2022,184150
+E07000011,Huntingdonshire,East of England,2023,187156
+E07000011,Huntingdonshire,East of England,2024,190370
+E07000011,Huntingdonshire,East of England,2025,191941
+E07000012,South Cambridgeshire,East of England,2019,159031
+E07000012,South Cambridgeshire,East of England,2020,160548
+E07000012,South Cambridgeshire,East of England,2021,163042
+E07000012,South Cambridgeshire,East of England,2022,165766
+E07000012,South Cambridgeshire,East of England,2023,169601
+E07000012,South Cambridgeshire,East of England,2024,172543
+E07000012,South Cambridgeshire,East of England,2025,174641
+E07000032,Amber Valley,East Midlands,2019,125791
+E07000032,Amber Valley,East Midlands,2020,125953
+E07000032,Amber Valley,East Midlands,2021,126442
+E07000032,Amber Valley,East Midlands,2022,126947
+E07000032,Amber Valley,East Midlands,2023,128293
+E07000032,Amber Valley,East Midlands,2024,130238
+E07000032,Amber Valley,East Midlands,2025,131894
+E07000033,Bolsover,East Midlands,2019,79178
+E07000033,Bolsover,East Midlands,2020,79647
+E07000033,Bolsover,East Midlands,2021,80473
+E07000033,Bolsover,East Midlands,2022,81480
+E07000033,Bolsover,East Midlands,2023,82774
+E07000033,Bolsover,East Midlands,2024,83679
+E07000033,Bolsover,East Midlands,2025,84397
+E07000034,Chesterfield,East Midlands,2019,104154
+E07000034,Chesterfield,East Midlands,2020,103761
+E07000034,Chesterfield,East Midlands,2021,103673
+E07000034,Chesterfield,East Midlands,2022,104118
+E07000034,Chesterfield,East Midlands,2023,105217
+E07000034,Chesterfield,East Midlands,2024,105807
+E07000034,Chesterfield,East Midlands,2025,106419
+E07000035,Derbyshire Dales,East Midlands,2019,71190
+E07000035,Derbyshire Dales,East Midlands,2020,70972
+E07000035,Derbyshire Dales,East Midlands,2021,71659
+E07000035,Derbyshire Dales,East Midlands,2022,71713
+E07000035,Derbyshire Dales,East Midlands,2023,72027
+E07000035,Derbyshire Dales,East Midlands,2024,71762
+E07000035,Derbyshire Dales,East Midlands,2025,72028
+E07000036,Erewash,East Midlands,2019,113711
+E07000036,Erewash,East Midlands,2020,113348
+E07000036,Erewash,East Midlands,2021,113039
+E07000036,Erewash,East Midlands,2022,112905
+E07000036,Erewash,East Midlands,2023,113988
+E07000036,Erewash,East Midlands,2024,113816
+E07000036,Erewash,East Midlands,2025,113474
+E07000037,High Peak,East Midlands,2019,91170
+E07000037,High Peak,East Midlands,2020,90909
+E07000037,High Peak,East Midlands,2021,91079
+E07000037,High Peak,East Midlands,2022,91093
+E07000037,High Peak,East Midlands,2023,91733
+E07000037,High Peak,East Midlands,2024,91892
+E07000037,High Peak,East Midlands,2025,91676
+E07000038,North East Derbyshire,East Midlands,2019,100371
+E07000038,North East Derbyshire,East Midlands,2020,100978
+E07000038,North East Derbyshire,East Midlands,2021,102294
+E07000038,North East Derbyshire,East Midlands,2022,103802
+E07000038,North East Derbyshire,East Midlands,2023,104824
+E07000038,North East Derbyshire,East Midlands,2024,106550
+E07000038,North East Derbyshire,East Midlands,2025,107888
+E07000039,South Derbyshire,East Midlands,2019,103315
+E07000039,South Derbyshire,East Midlands,2020,105265
+E07000039,South Derbyshire,East Midlands,2021,108051
+E07000039,South Derbyshire,East Midlands,2022,111144
+E07000039,South Derbyshire,East Midlands,2023,114296
+E07000039,South Derbyshire,East Midlands,2024,117169
+E07000039,South Derbyshire,East Midlands,2025,119441
+E07000040,East Devon,South West,2019,147346
+E07000040,East Devon,South West,2020,148592
+E07000040,East Devon,South West,2021,152065
+E07000040,East Devon,South West,2022,154235
+E07000040,East Devon,South West,2023,156331
+E07000040,East Devon,South West,2024,157986
+E07000040,East Devon,South West,2025,159637
+E07000041,Exeter,South West,2019,126312
+E07000041,Exeter,South West,2020,127345
+E07000041,Exeter,South West,2021,129527
+E07000041,Exeter,South West,2022,134662
+E07000041,Exeter,South West,2023,136288
+E07000041,Exeter,South West,2024,139007
+E07000041,Exeter,South West,2025,137894
+E07000042,Mid Devon,South West,2019,81434
+E07000042,Mid Devon,South West,2020,82130
+E07000042,Mid Devon,South West,2021,83171
+E07000042,Mid Devon,South West,2022,83864
+E07000042,Mid Devon,South West,2023,84405
+E07000042,Mid Devon,South West,2024,85102
+E07000042,Mid Devon,South West,2025,85593
+E07000043,North Devon,South West,2019,97325
+E07000043,North Devon,South West,2020,97622
+E07000043,North Devon,South West,2021,99398
+E07000043,North Devon,South West,2022,100393
+E07000043,North Devon,South West,2023,100519
+E07000043,North Devon,South West,2024,101035
+E07000043,North Devon,South West,2025,101281
+E07000044,South Hams,South West,2019,86458
+E07000044,South Hams,South West,2020,87371
+E07000044,South Hams,South West,2021,89161
+E07000044,South Hams,South West,2022,89758
+E07000044,South Hams,South West,2023,90954
+E07000044,South Hams,South West,2024,92054
+E07000044,South Hams,South West,2025,93171
+E07000045,Teignbridge,South West,2019,133965
+E07000045,Teignbridge,South West,2020,133869
+E07000045,Teignbridge,South West,2021,135189
+E07000045,Teignbridge,South West,2022,135899
+E07000045,Teignbridge,South West,2023,137306
+E07000045,Teignbridge,South West,2024,138296
+E07000045,Teignbridge,South West,2025,138607
+E07000046,Torridge,South West,2019,67837
+E07000046,Torridge,South West,2020,67631
+E07000046,Torridge,South West,2021,68444
+E07000046,Torridge,South West,2022,68637
+E07000046,Torridge,South West,2023,69238
+E07000046,Torridge,South West,2024,69714
+E07000046,Torridge,South West,2025,70378
+E07000047,West Devon,South West,2019,55865
+E07000047,West Devon,South West,2020,56236
+E07000047,West Devon,South West,2021,57480
+E07000047,West Devon,South West,2022,58152
+E07000047,West Devon,South West,2023,58889
+E07000047,West Devon,South West,2024,58849
+E07000047,West Devon,South West,2025,58980
+E07000061,Eastbourne,South East,2019,102754
+E07000061,Eastbourne,South East,2020,101984
+E07000061,Eastbourne,South East,2021,101601
+E07000061,Eastbourne,South East,2022,102320
+E07000061,Eastbourne,South East,2023,103876
+E07000061,Eastbourne,South East,2024,104271
+E07000061,Eastbourne,South East,2025,103894
+E07000062,Hastings,South East,2019,91570
+E07000062,Hastings,South East,2020,91130
+E07000062,Hastings,South East,2021,90974
+E07000062,Hastings,South East,2022,90672
+E07000062,Hastings,South East,2023,91091
+E07000062,Hastings,South East,2024,91017
+E07000062,Hastings,South East,2025,90855
+E07000063,Lewes,South East,2019,100813
+E07000063,Lewes,South East,2020,100443
+E07000063,Lewes,South East,2021,100166
+E07000063,Lewes,South East,2022,100655
+E07000063,Lewes,South East,2023,101645
+E07000063,Lewes,South East,2024,102323
+E07000063,Lewes,South East,2025,102648
+E07000064,Rother,South East,2019,92581
+E07000064,Rother,South East,2020,92734
+E07000064,Rother,South East,2021,93409
+E07000064,Rother,South East,2022,94255
+E07000064,Rother,South East,2023,95035
+E07000064,Rother,South East,2024,95947
+E07000064,Rother,South East,2025,96150
+E07000065,Wealden,South East,2019,157543
+E07000065,Wealden,South East,2020,158291
+E07000065,Wealden,South East,2021,160711
+E07000065,Wealden,South East,2022,162974
+E07000065,Wealden,South East,2023,164834
+E07000065,Wealden,South East,2024,166776
+E07000065,Wealden,South East,2025,168308
+E07000066,Basildon,East of England,2019,187714
+E07000066,Basildon,East of England,2020,187796
+E07000066,Basildon,East of England,2021,187718
+E07000066,Basildon,East of England,2022,188708
+E07000066,Basildon,East of England,2023,190777
+E07000066,Basildon,East of England,2024,192810
+E07000066,Basildon,East of England,2025,193489
+E07000067,Braintree,East of England,2019,153439
+E07000067,Braintree,East of England,2020,154107
+E07000067,Braintree,East of England,2021,155693
+E07000067,Braintree,East of England,2022,157495
+E07000067,Braintree,East of England,2023,160135
+E07000067,Braintree,East of England,2024,163745
+E07000067,Braintree,East of England,2025,166471
+E07000068,Brentwood,East of England,2019,77231
+E07000068,Brentwood,East of England,2020,77339
+E07000068,Brentwood,East of England,2021,77111
+E07000068,Brentwood,East of England,2022,77278
+E07000068,Brentwood,East of England,2023,78250
+E07000068,Brentwood,East of England,2024,78959
+E07000068,Brentwood,East of England,2025,80104
+E07000069,Castle Point,East of England,2019,89619
+E07000069,Castle Point,East of England,2020,89782
+E07000069,Castle Point,East of England,2021,89712
+E07000069,Castle Point,East of England,2022,89630
+E07000069,Castle Point,East of England,2023,89818
+E07000069,Castle Point,East of England,2024,90121
+E07000069,Castle Point,East of England,2025,90613
+E07000070,Chelmsford,East of England,2019,179882
+E07000070,Chelmsford,East of England,2020,180488
+E07000070,Chelmsford,East of England,2021,181827
+E07000070,Chelmsford,East of England,2022,183444
+E07000070,Chelmsford,East of England,2023,185919
+E07000070,Chelmsford,East of England,2024,188328
+E07000070,Chelmsford,East of England,2025,190570
+E07000071,Colchester,East of England,2019,190470
+E07000071,Colchester,East of England,2020,191979
+E07000071,Colchester,East of England,2021,192658
+E07000071,Colchester,East of England,2022,194696
+E07000071,Colchester,East of England,2023,198691
+E07000071,Colchester,East of England,2024,199730
+E07000071,Colchester,East of England,2025,201163
+E07000072,Epping Forest,East of England,2019,134206
+E07000072,Epping Forest,East of England,2020,134569
+E07000072,Epping Forest,East of England,2021,134941
+E07000072,Epping Forest,East of England,2022,134985
+E07000072,Epping Forest,East of England,2023,136224
+E07000072,Epping Forest,East of England,2024,137184
+E07000072,Epping Forest,East of England,2025,138394
+E07000073,Harlow,East of England,2019,91952
+E07000073,Harlow,East of England,2020,92415
+E07000073,Harlow,East of England,2021,93428
+E07000073,Harlow,East of England,2022,94556
+E07000073,Harlow,East of England,2023,96341
+E07000073,Harlow,East of England,2024,98130
+E07000073,Harlow,East of England,2025,98543
+E07000074,Maldon,East of England,2019,64481
+E07000074,Maldon,East of England,2020,65090
+E07000074,Maldon,East of England,2021,66611
+E07000074,Maldon,East of England,2022,67595
+E07000074,Maldon,East of England,2023,68370
+E07000074,Maldon,East of England,2024,69039
+E07000074,Maldon,East of England,2025,70196
+E07000075,Rochford,East of England,2019,85290
+E07000075,Rochford,East of England,2020,85213
+E07000075,Rochford,East of England,2021,86181
+E07000075,Rochford,East of England,2022,87204
+E07000075,Rochford,East of England,2023,88405
+E07000075,Rochford,East of England,2024,89521
+E07000075,Rochford,East of England,2025,90760
+E07000076,Tendring,East of England,2019,145696
+E07000076,Tendring,East of England,2020,146255
+E07000076,Tendring,East of England,2021,148925
+E07000076,Tendring,East of England,2022,151587
+E07000076,Tendring,East of England,2023,154332
+E07000076,Tendring,East of England,2024,156408
+E07000076,Tendring,East of England,2025,159060
+E07000077,Uttlesford,East of England,2019,89361
+E07000077,Uttlesford,East of England,2020,90482
+E07000077,Uttlesford,East of England,2021,91921
+E07000077,Uttlesford,East of England,2022,92620
+E07000077,Uttlesford,East of England,2023,93869
+E07000077,Uttlesford,East of England,2024,94953
+E07000077,Uttlesford,East of England,2025,96762
+E07000078,Cheltenham,South West,2019,119459
+E07000078,Cheltenham,South West,2020,118924
+E07000078,Cheltenham,South West,2021,118838
+E07000078,Cheltenham,South West,2022,119521
+E07000078,Cheltenham,South West,2023,120759
+E07000078,Cheltenham,South West,2024,121461
+E07000078,Cheltenham,South West,2025,121452
+E07000079,Cotswold,South West,2019,89632
+E07000079,Cotswold,South West,2020,89824
+E07000079,Cotswold,South West,2021,91076
+E07000079,Cotswold,South West,2022,91403
+E07000079,Cotswold,South West,2023,91686
+E07000079,Cotswold,South West,2024,91728
+E07000079,Cotswold,South West,2025,91563
+E07000080,Forest of Dean,South West,2019,86274
+E07000080,Forest of Dean,South West,2020,86454
+E07000080,Forest of Dean,South West,2021,87114
+E07000080,Forest of Dean,South West,2022,87923
+E07000080,Forest of Dean,South West,2023,89076
+E07000080,Forest of Dean,South West,2024,89848
+E07000080,Forest of Dean,South West,2025,90157
+E07000081,Gloucester,South West,2019,131776
+E07000081,Gloucester,South West,2020,132112
+E07000081,Gloucester,South West,2021,132564
+E07000081,Gloucester,South West,2022,133664
+E07000081,Gloucester,South West,2023,136082
+E07000081,Gloucester,South West,2024,137857
+E07000081,Gloucester,South West,2025,138565
+E07000082,Stroud,South West,2019,118832
+E07000082,Stroud,South West,2020,119511
+E07000082,Stroud,South West,2021,121493
+E07000082,Stroud,South West,2022,123185
+E07000082,Stroud,South West,2023,124399
+E07000082,Stroud,South West,2024,125507
+E07000082,Stroud,South West,2025,126418
+E07000083,Tewkesbury,South West,2019,92703
+E07000083,Tewkesbury,South West,2020,93747
+E07000083,Tewkesbury,South West,2021,95400
+E07000083,Tewkesbury,South West,2022,96949
+E07000083,Tewkesbury,South West,2023,99404
+E07000083,Tewkesbury,South West,2024,101708
+E07000083,Tewkesbury,South West,2025,103753
+E07000084,Basingstoke and Deane,South East,2019,181396
+E07000084,Basingstoke and Deane,South East,2020,183125
+E07000084,Basingstoke and Deane,South East,2021,185713
+E07000084,Basingstoke and Deane,South East,2022,188147
+E07000084,Basingstoke and Deane,South East,2023,191157
+E07000084,Basingstoke and Deane,South East,2024,192965
+E07000084,Basingstoke and Deane,South East,2025,194037
+E07000085,East Hampshire,South East,2019,122154
+E07000085,East Hampshire,South East,2020,123725
+E07000085,East Hampshire,South East,2021,126192
+E07000085,East Hampshire,South East,2022,127296
+E07000085,East Hampshire,South East,2023,128944
+E07000085,East Hampshire,South East,2024,129865
+E07000085,East Hampshire,South East,2025,130599
+E07000086,Eastleigh,South East,2019,132175
+E07000086,Eastleigh,South East,2020,134090
+E07000086,Eastleigh,South East,2021,136963
+E07000086,Eastleigh,South East,2022,139002
+E07000086,Eastleigh,South East,2023,140845
+E07000086,Eastleigh,South East,2024,142678
+E07000086,Eastleigh,South East,2025,143710
+E07000087,Fareham,South East,2019,114879
+E07000087,Fareham,South East,2020,114777
+E07000087,Fareham,South East,2021,114952
+E07000087,Fareham,South East,2022,114595
+E07000087,Fareham,South East,2023,114705
+E07000087,Fareham,South East,2024,115208
+E07000087,Fareham,South East,2025,115373
+E07000088,Gosport,South East,2019,83022
+E07000088,Gosport,South East,2020,82588
+E07000088,Gosport,South East,2021,82169
+E07000088,Gosport,South East,2022,82371
+E07000088,Gosport,South East,2023,82662
+E07000088,Gosport,South East,2024,82727
+E07000088,Gosport,South East,2025,82618
+E07000089,Hart,South East,2019,97727
+E07000089,Hart,South East,2020,98299
+E07000089,Hart,South East,2021,100262
+E07000089,Hart,South East,2022,100943
+E07000089,Hart,South East,2023,102284
+E07000089,Hart,South East,2024,103031
+E07000089,Hart,South East,2025,103335
+E07000090,Havant,South East,2019,124099
+E07000090,Havant,South East,2020,124018
+E07000090,Havant,South East,2021,124467
+E07000090,Havant,South East,2022,124713
+E07000090,Havant,South East,2023,125911
+E07000090,Havant,South East,2024,126794
+E07000090,Havant,South East,2025,127362
+E07000091,New Forest,South East,2019,177111
+E07000091,New Forest,South East,2020,175937
+E07000091,New Forest,South East,2021,176217
+E07000091,New Forest,South East,2022,175914
+E07000091,New Forest,South East,2023,175724
+E07000091,New Forest,South East,2024,175845
+E07000091,New Forest,South East,2025,175930
+E07000092,Rushmoor,South East,2019,99756
+E07000092,Rushmoor,South East,2020,100140
+E07000092,Rushmoor,South East,2021,100096
+E07000092,Rushmoor,South East,2022,101022
+E07000092,Rushmoor,South East,2023,103064
+E07000092,Rushmoor,South East,2024,105444
+E07000092,Rushmoor,South East,2025,106185
+E07000093,Test Valley,South East,2019,127652
+E07000093,Test Valley,South East,2020,128858
+E07000093,Test Valley,South East,2021,131158
+E07000093,Test Valley,South East,2022,132879
+E07000093,Test Valley,South East,2023,134368
+E07000093,Test Valley,South East,2024,135169
+E07000093,Test Valley,South East,2025,135698
+E07000094,Winchester,South East,2019,124407
+E07000094,Winchester,South East,2020,125754
+E07000094,Winchester,South East,2021,127921
+E07000094,Winchester,South East,2022,130537
+E07000094,Winchester,South East,2023,133284
+E07000094,Winchester,South East,2024,135444
+E07000094,Winchester,South East,2025,136856
+E07000095,Broxbourne,East of England,2019,98869
+E07000095,Broxbourne,East of England,2020,99311
+E07000095,Broxbourne,East of England,2021,99142
+E07000095,Broxbourne,East of England,2022,99053
+E07000095,Broxbourne,East of England,2023,100744
+E07000095,Broxbourne,East of England,2024,101886
+E07000095,Broxbourne,East of England,2025,103130
+E07000096,Dacorum,East of England,2019,154367
+E07000096,Dacorum,East of England,2020,154815
+E07000096,Dacorum,East of England,2021,155211
+E07000096,Dacorum,East of England,2022,156239
+E07000096,Dacorum,East of England,2023,158612
+E07000096,Dacorum,East of England,2024,161139
+E07000096,Dacorum,East of England,2025,162316
+E07000098,Hertsmere,East of England,2019,107234
+E07000098,Hertsmere,East of England,2020,107612
+E07000098,Hertsmere,East of England,2021,108129
+E07000098,Hertsmere,East of England,2022,108522
+E07000098,Hertsmere,East of England,2023,109558
+E07000098,Hertsmere,East of England,2024,109993
+E07000098,Hertsmere,East of England,2025,110242
+E07000099,North Hertfordshire,East of England,2019,133195
+E07000099,North Hertfordshire,East of England,2020,133054
+E07000099,North Hertfordshire,East of England,2021,133583
+E07000099,North Hertfordshire,East of England,2022,134189
+E07000099,North Hertfordshire,East of England,2023,135580
+E07000099,North Hertfordshire,East of England,2024,136818
+E07000099,North Hertfordshire,East of England,2025,137365
+E07000102,Three Rivers,East of England,2019,93443
+E07000102,Three Rivers,East of England,2020,93795
+E07000102,Three Rivers,East of England,2021,93934
+E07000102,Three Rivers,East of England,2022,94219
+E07000102,Three Rivers,East of England,2023,95047
+E07000102,Three Rivers,East of England,2024,95575
+E07000102,Three Rivers,East of England,2025,96068
+E07000103,Watford,East of England,2019,102172
+E07000103,Watford,East of England,2020,102322
+E07000103,Watford,East of England,2021,102507
+E07000103,Watford,East of England,2022,103186
+E07000103,Watford,East of England,2023,105214
+E07000103,Watford,East of England,2024,106799
+E07000103,Watford,East of England,2025,107658
+E07000105,Ashford,South East,2019,130466
+E07000105,Ashford,South East,2020,131431
+E07000105,Ashford,South East,2021,133221
+E07000105,Ashford,South East,2022,135671
+E07000105,Ashford,South East,2023,138692
+E07000105,Ashford,South East,2024,140812
+E07000105,Ashford,South East,2025,142523
+E07000106,Canterbury,South East,2019,157109
+E07000106,Canterbury,South East,2020,157187
+E07000106,Canterbury,South East,2021,156631
+E07000106,Canterbury,South East,2022,159081
+E07000106,Canterbury,South East,2023,161601
+E07000106,Canterbury,South East,2024,162372
+E07000106,Canterbury,South East,2025,162612
+E07000107,Dartford,South East,2019,113928
+E07000107,Dartford,South East,2020,115572
+E07000107,Dartford,South East,2021,116819
+E07000107,Dartford,South East,2022,119075
+E07000107,Dartford,South East,2023,121765
+E07000107,Dartford,South East,2024,124594
+E07000107,Dartford,South East,2025,126297
+E07000108,Dover,South East,2019,115902
+E07000108,Dover,South East,2020,116134
+E07000108,Dover,South East,2021,116549
+E07000108,Dover,South East,2022,117514
+E07000108,Dover,South East,2023,118950
+E07000108,Dover,South East,2024,119805
+E07000108,Dover,South East,2025,121055
+E07000109,Gravesham,South East,2019,107348
+E07000109,Gravesham,South East,2020,107146
+E07000109,Gravesham,South East,2021,106883
+E07000109,Gravesham,South East,2022,107120
+E07000109,Gravesham,South East,2023,109114
+E07000109,Gravesham,South East,2024,110715
+E07000109,Gravesham,South East,2025,111221
+E07000110,Maidstone,South East,2019,171816
+E07000110,Maidstone,South East,2020,173272
+E07000110,Maidstone,South East,2021,176697
+E07000110,Maidstone,South East,2022,180981
+E07000110,Maidstone,South East,2023,185674
+E07000110,Maidstone,South East,2024,189189
+E07000110,Maidstone,South East,2025,191415
+E07000111,Sevenoaks,South East,2019,119575
+E07000111,Sevenoaks,South East,2020,120051
+E07000111,Sevenoaks,South East,2021,120823
+E07000111,Sevenoaks,South East,2022,121155
+E07000111,Sevenoaks,South East,2023,121788
+E07000111,Sevenoaks,South East,2024,122650
+E07000111,Sevenoaks,South East,2025,123183
+E07000112,Folkestone and Hythe,South East,2019,109659
+E07000112,Folkestone and Hythe,South East,2020,109587
+E07000112,Folkestone and Hythe,South East,2021,110040
+E07000112,Folkestone and Hythe,South East,2022,110179
+E07000112,Folkestone and Hythe,South East,2023,111188
+E07000112,Folkestone and Hythe,South East,2024,111908
+E07000112,Folkestone and Hythe,South East,2025,112163
+E07000113,Swale,South East,2019,149753
+E07000113,Swale,South East,2020,150584
+E07000113,Swale,South East,2021,152218
+E07000113,Swale,South East,2022,154683
+E07000113,Swale,South East,2023,156521
+E07000113,Swale,South East,2024,158754
+E07000113,Swale,South East,2025,160671
+E07000114,Thanet,South East,2019,140624
+E07000114,Thanet,South East,2020,139945
+E07000114,Thanet,South East,2021,140658
+E07000114,Thanet,South East,2022,140511
+E07000114,Thanet,South East,2023,140794
+E07000114,Thanet,South East,2024,142158
+E07000114,Thanet,South East,2025,143618
+E07000115,Tonbridge and Malling,South East,2019,131502
+E07000115,Tonbridge and Malling,South East,2020,131791
+E07000115,Tonbridge and Malling,South East,2021,132363
+E07000115,Tonbridge and Malling,South East,2022,133709
+E07000115,Tonbridge and Malling,South East,2023,135495
+E07000115,Tonbridge and Malling,South East,2024,136685
+E07000115,Tonbridge and Malling,South East,2025,137913
+E07000116,Tunbridge Wells,South East,2019,115158
+E07000116,Tunbridge Wells,South East,2020,115271
+E07000116,Tunbridge Wells,South East,2021,115650
+E07000116,Tunbridge Wells,South East,2022,116233
+E07000116,Tunbridge Wells,South East,2023,117720
+E07000116,Tunbridge Wells,South East,2024,119435
+E07000116,Tunbridge Wells,South East,2025,120098
+E07000117,Burnley,North West,2019,92949
+E07000117,Burnley,North West,2020,93927
+E07000117,Burnley,North West,2021,94734
+E07000117,Burnley,North West,2022,95850
+E07000117,Burnley,North West,2023,97302
+E07000117,Burnley,North West,2024,99195
+E07000117,Burnley,North West,2025,100946
+E07000118,Chorley,North West,2019,116762
+E07000118,Chorley,North West,2020,117178
+E07000118,Chorley,North West,2021,117908
+E07000118,Chorley,North West,2022,118591
+E07000118,Chorley,North West,2023,119656
+E07000118,Chorley,North West,2024,120579
+E07000118,Chorley,North West,2025,121814
+E07000119,Fylde,North West,2019,79852
+E07000119,Fylde,North West,2020,80176
+E07000119,Fylde,North West,2021,81750
+E07000119,Fylde,North West,2022,82964
+E07000119,Fylde,North West,2023,84160
+E07000119,Fylde,North West,2024,85453
+E07000119,Fylde,North West,2025,86689
+E07000120,Hyndburn,North West,2019,81954
+E07000120,Hyndburn,North West,2020,82144
+E07000120,Hyndburn,North West,2021,82271
+E07000120,Hyndburn,North West,2022,83306
+E07000120,Hyndburn,North West,2023,84556
+E07000120,Hyndburn,North West,2024,85895
+E07000120,Hyndburn,North West,2025,86908
+E07000121,Lancaster,North West,2019,139795
+E07000121,Lancaster,North West,2020,140881
+E07000121,Lancaster,North West,2021,142351
+E07000121,Lancaster,North West,2022,144594
+E07000121,Lancaster,North West,2023,145458
+E07000121,Lancaster,North West,2024,145332
+E07000121,Lancaster,North West,2025,145237
+E07000122,Pendle,North West,2019,94896
+E07000122,Pendle,North West,2020,95099
+E07000122,Pendle,North West,2021,95819
+E07000122,Pendle,North West,2022,96483
+E07000122,Pendle,North West,2023,97752
+E07000122,Pendle,North West,2024,99643
+E07000122,Pendle,North West,2025,100203
+E07000123,Preston,North West,2019,144624
+E07000123,Preston,North West,2020,145912
+E07000123,Preston,North West,2021,147786
+E07000123,Preston,North West,2022,152462
+E07000123,Preston,North West,2023,158206
+E07000123,Preston,North West,2024,161593
+E07000123,Preston,North West,2025,164498
+E07000124,Ribble Valley,North West,2019,59903
+E07000124,Ribble Valley,North West,2020,60780
+E07000124,Ribble Valley,North West,2021,61865
+E07000124,Ribble Valley,North West,2022,63178
+E07000124,Ribble Valley,North West,2023,64678
+E07000124,Ribble Valley,North West,2024,65761
+E07000124,Ribble Valley,North West,2025,66938
+E07000125,Rossendale,North West,2019,70884
+E07000125,Rossendale,North West,2020,70811
+E07000125,Rossendale,North West,2021,71008
+E07000125,Rossendale,North West,2022,71178
+E07000125,Rossendale,North West,2023,71800
+E07000125,Rossendale,North West,2024,72841
+E07000125,Rossendale,North West,2025,73688
+E07000126,South Ribble,North West,2019,110477
+E07000126,South Ribble,North West,2020,110613
+E07000126,South Ribble,North West,2021,111203
+E07000126,South Ribble,North West,2022,112213
+E07000126,South Ribble,North West,2023,113721
+E07000126,South Ribble,North West,2024,115727
+E07000126,South Ribble,North West,2025,117554
+E07000127,West Lancashire,North West,2019,115744
+E07000127,West Lancashire,North West,2020,116198
+E07000127,West Lancashire,North West,2021,117099
+E07000127,West Lancashire,North West,2022,119436
+E07000127,West Lancashire,North West,2023,120263
+E07000127,West Lancashire,North West,2024,122054
+E07000127,West Lancashire,North West,2025,123564
+E07000128,Wyre,North West,2019,109544
+E07000128,Wyre,North West,2020,110409
+E07000128,Wyre,North West,2021,112434
+E07000128,Wyre,North West,2022,114780
+E07000128,Wyre,North West,2023,116521
+E07000128,Wyre,North West,2024,118366
+E07000128,Wyre,North West,2025,120528
+E07000129,Blaby,East Midlands,2019,101777
+E07000129,Blaby,East Midlands,2020,102293
+E07000129,Blaby,East Midlands,2021,103271
+E07000129,Blaby,East Midlands,2022,104178
+E07000129,Blaby,East Midlands,2023,105336
+E07000129,Blaby,East Midlands,2024,107845
+E07000129,Blaby,East Midlands,2025,108423
+E07000130,Charnwood,East Midlands,2019,180988
+E07000130,Charnwood,East Midlands,2020,182108
+E07000130,Charnwood,East Midlands,2021,182906
+E07000130,Charnwood,East Midlands,2022,185145
+E07000130,Charnwood,East Midlands,2023,187150
+E07000130,Charnwood,East Midlands,2024,188310
+E07000130,Charnwood,East Midlands,2025,189718
+E07000131,Harborough,East Midlands,2019,93661
+E07000131,Harborough,East Midlands,2020,95288
+E07000131,Harborough,East Midlands,2021,98254
+E07000131,Harborough,East Midlands,2022,100625
+E07000131,Harborough,East Midlands,2023,102885
+E07000131,Harborough,East Midlands,2024,104619
+E07000131,Harborough,East Midlands,2025,106577
+E07000132,Hinckley and Bosworth,East Midlands,2019,112688
+E07000132,Hinckley and Bosworth,East Midlands,2020,113051
+E07000132,Hinckley and Bosworth,East Midlands,2021,113653
+E07000132,Hinckley and Bosworth,East Midlands,2022,114285
+E07000132,Hinckley and Bosworth,East Midlands,2023,115267
+E07000132,Hinckley and Bosworth,East Midlands,2024,116612
+E07000132,Hinckley and Bosworth,East Midlands,2025,118240
+E07000133,Melton,East Midlands,2019,51470
+E07000133,Melton,East Midlands,2020,51583
+E07000133,Melton,East Midlands,2021,51756
+E07000133,Melton,East Midlands,2022,52406
+E07000133,Melton,East Midlands,2023,53221
+E07000133,Melton,East Midlands,2024,53922
+E07000133,Melton,East Midlands,2025,54694
+E07000134,North West Leicestershire,East Midlands,2019,102461
+E07000134,North West Leicestershire,East Midlands,2020,103344
+E07000134,North West Leicestershire,East Midlands,2021,105004
+E07000134,North West Leicestershire,East Midlands,2022,107725
+E07000134,North West Leicestershire,East Midlands,2023,110237
+E07000134,North West Leicestershire,East Midlands,2024,111876
+E07000134,North West Leicestershire,East Midlands,2025,113263
+E07000135,Oadby and Wigston,East Midlands,2019,57772
+E07000135,Oadby and Wigston,East Midlands,2020,57869
+E07000135,Oadby and Wigston,East Midlands,2021,57788
+E07000135,Oadby and Wigston,East Midlands,2022,58479
+E07000135,Oadby and Wigston,East Midlands,2023,59627
+E07000135,Oadby and Wigston,East Midlands,2024,61293
+E07000135,Oadby and Wigston,East Midlands,2025,61533
+E07000136,Boston,East Midlands,2019,70226
+E07000136,Boston,East Midlands,2020,70181
+E07000136,Boston,East Midlands,2021,70815
+E07000136,Boston,East Midlands,2022,71618
+E07000136,Boston,East Midlands,2023,72428
+E07000136,Boston,East Midlands,2024,72288
+E07000136,Boston,East Midlands,2025,72092
+E07000137,East Lindsey,East Midlands,2019,142039
+E07000137,East Lindsey,East Midlands,2020,141665
+E07000137,East Lindsey,East Midlands,2021,142916
+E07000137,East Lindsey,East Midlands,2022,144293
+E07000137,East Lindsey,East Midlands,2023,145140
+E07000137,East Lindsey,East Midlands,2024,145345
+E07000137,East Lindsey,East Midlands,2025,146756
+E07000138,Lincoln,East Midlands,2019,103604
+E07000138,Lincoln,East Midlands,2020,103531
+E07000138,Lincoln,East Midlands,2021,102411
+E07000138,Lincoln,East Midlands,2022,103165
+E07000138,Lincoln,East Midlands,2023,104303
+E07000138,Lincoln,East Midlands,2024,104939
+E07000138,Lincoln,East Midlands,2025,103351
+E07000139,North Kesteven,East Midlands,2019,115821
+E07000139,North Kesteven,East Midlands,2020,117057
+E07000139,North Kesteven,East Midlands,2021,118502
+E07000139,North Kesteven,East Midlands,2022,119727
+E07000139,North Kesteven,East Midlands,2023,121086
+E07000139,North Kesteven,East Midlands,2024,122346
+E07000139,North Kesteven,East Midlands,2025,123267
+E07000140,South Holland,East Midlands,2019,93467
+E07000140,South Holland,East Midlands,2020,94029
+E07000140,South Holland,East Midlands,2021,95490
+E07000140,South Holland,East Midlands,2022,97274
+E07000140,South Holland,East Midlands,2023,98533
+E07000140,South Holland,East Midlands,2024,99638
+E07000140,South Holland,East Midlands,2025,100758
+E07000141,South Kesteven,East Midlands,2019,142212
+E07000141,South Kesteven,East Midlands,2020,142869
+E07000141,South Kesteven,East Midlands,2021,143751
+E07000141,South Kesteven,East Midlands,2022,144295
+E07000141,South Kesteven,East Midlands,2023,146145
+E07000141,South Kesteven,East Midlands,2024,147049
+E07000141,South Kesteven,East Midlands,2025,148069
+E07000142,West Lindsey,East Midlands,2019,93894
+E07000142,West Lindsey,East Midlands,2020,94278
+E07000142,West Lindsey,East Midlands,2021,95555
+E07000142,West Lindsey,East Midlands,2022,96768
+E07000142,West Lindsey,East Midlands,2023,98072
+E07000142,West Lindsey,East Midlands,2024,98928
+E07000142,West Lindsey,East Midlands,2025,99716
+E07000143,Breckland,East of England,2019,139523
+E07000143,Breckland,East of England,2020,140408
+E07000143,Breckland,East of England,2021,142160
+E07000143,Breckland,East of England,2022,143566
+E07000143,Breckland,East of England,2023,145188
+E07000143,Breckland,East of England,2024,146784
+E07000143,Breckland,East of England,2025,148095
+E07000144,Broadland,East of England,2019,129721
+E07000144,Broadland,East of England,2020,130760
+E07000144,Broadland,East of England,2021,132238
+E07000144,Broadland,East of England,2022,133802
+E07000144,Broadland,East of England,2023,135955
+E07000144,Broadland,East of England,2024,137892
+E07000144,Broadland,East of England,2025,139652
+E07000145,Great Yarmouth,East of England,2019,100448
+E07000145,Great Yarmouth,East of England,2020,99851
+E07000145,Great Yarmouth,East of England,2021,100179
+E07000145,Great Yarmouth,East of England,2022,99906
+E07000145,Great Yarmouth,East of England,2023,100418
+E07000145,Great Yarmouth,East of England,2024,100666
+E07000145,Great Yarmouth,East of England,2025,100957
+E07000146,King's Lynn and West Norfolk,East of England,2019,153332
+E07000146,King's Lynn and West Norfolk,East of England,2020,153023
+E07000146,King's Lynn and West Norfolk,East of England,2021,154920
+E07000146,King's Lynn and West Norfolk,East of England,2022,155678
+E07000146,King's Lynn and West Norfolk,East of England,2023,156240
+E07000146,King's Lynn and West Norfolk,East of England,2024,156192
+E07000146,King's Lynn and West Norfolk,East of England,2025,156943
+E07000147,North Norfolk,East of England,2019,102509
+E07000147,North Norfolk,East of England,2020,102064
+E07000147,North Norfolk,East of England,2021,103239
+E07000147,North Norfolk,East of England,2022,103218
+E07000147,North Norfolk,East of England,2023,103486
+E07000147,North Norfolk,East of England,2024,103431
+E07000147,North Norfolk,East of England,2025,103708
+E07000148,Norwich,East of England,2019,143300
+E07000148,Norwich,East of England,2020,143935
+E07000148,Norwich,East of England,2021,143217
+E07000148,Norwich,East of England,2022,145046
+E07000148,Norwich,East of England,2023,146399
+E07000148,Norwich,East of England,2024,147119
+E07000148,Norwich,East of England,2025,145676
+E07000149,South Norfolk,East of England,2019,138131
+E07000149,South Norfolk,East of England,2020,139842
+E07000149,South Norfolk,East of England,2021,142509
+E07000149,South Norfolk,East of England,2022,144529
+E07000149,South Norfolk,East of England,2023,146614
+E07000149,South Norfolk,East of England,2024,148384
+E07000149,South Norfolk,East of England,2025,150396
+E07000170,Ashfield,East Midlands,2019,126521
+E07000170,Ashfield,East Midlands,2020,126687
+E07000170,Ashfield,East Midlands,2021,126356
+E07000170,Ashfield,East Midlands,2022,127024
+E07000170,Ashfield,East Midlands,2023,128242
+E07000170,Ashfield,East Midlands,2024,129210
+E07000170,Ashfield,East Midlands,2025,130581
+E07000171,Bassetlaw,East Midlands,2019,116485
+E07000171,Bassetlaw,East Midlands,2020,117068
+E07000171,Bassetlaw,East Midlands,2021,118327
+E07000171,Bassetlaw,East Midlands,2022,120055
+E07000171,Bassetlaw,East Midlands,2023,122561
+E07000171,Bassetlaw,East Midlands,2024,124742
+E07000171,Bassetlaw,East Midlands,2025,126454
+E07000172,Broxtowe,East Midlands,2019,111257
+E07000172,Broxtowe,East Midlands,2020,111397
+E07000172,Broxtowe,East Midlands,2021,110796
+E07000172,Broxtowe,East Midlands,2022,112314
+E07000172,Broxtowe,East Midlands,2023,113488
+E07000172,Broxtowe,East Midlands,2024,114124
+E07000172,Broxtowe,East Midlands,2025,113963
+E07000173,Gedling,East Midlands,2019,117129
+E07000173,Gedling,East Midlands,2020,117141
+E07000173,Gedling,East Midlands,2021,117291
+E07000173,Gedling,East Midlands,2022,117703
+E07000173,Gedling,East Midlands,2023,118981
+E07000173,Gedling,East Midlands,2024,119996
+E07000173,Gedling,East Midlands,2025,121105
+E07000174,Mansfield,East Midlands,2019,110237
+E07000174,Mansfield,East Midlands,2020,109964
+E07000174,Mansfield,East Midlands,2021,110592
+E07000174,Mansfield,East Midlands,2022,111222
+E07000174,Mansfield,East Midlands,2023,112374
+E07000174,Mansfield,East Midlands,2024,113291
+E07000174,Mansfield,East Midlands,2025,113682
+E07000175,Newark and Sherwood,East Midlands,2019,121624
+E07000175,Newark and Sherwood,East Midlands,2020,121831
+E07000175,Newark and Sherwood,East Midlands,2021,123352
+E07000175,Newark and Sherwood,East Midlands,2022,125035
+E07000175,Newark and Sherwood,East Midlands,2023,126422
+E07000175,Newark and Sherwood,East Midlands,2024,127863
+E07000175,Newark and Sherwood,East Midlands,2025,128684
+E07000176,Rushcliffe,East Midlands,2019,116647
+E07000176,Rushcliffe,East Midlands,2020,118030
+E07000176,Rushcliffe,East Midlands,2021,119418
+E07000176,Rushcliffe,East Midlands,2022,121706
+E07000176,Rushcliffe,East Midlands,2023,124076
+E07000176,Rushcliffe,East Midlands,2024,126124
+E07000176,Rushcliffe,East Midlands,2025,127857
+E07000177,Cherwell,South East,2019,156447
+E07000177,Cherwell,South East,2020,158435
+E07000177,Cherwell,South East,2021,161830
+E07000177,Cherwell,South East,2022,164566
+E07000177,Cherwell,South East,2023,167778
+E07000177,Cherwell,South East,2024,170734
+E07000177,Cherwell,South East,2025,172178
+E07000178,Oxford,South East,2019,160789
+E07000178,Oxford,South East,2020,160064
+E07000178,Oxford,South East,2021,160379
+E07000178,Oxford,South East,2022,164237
+E07000178,Oxford,South East,2023,167251
+E07000178,Oxford,South East,2024,167827
+E07000178,Oxford,South East,2025,165940
+E07000179,South Oxfordshire,South East,2019,144875
+E07000179,South Oxfordshire,South East,2020,146844
+E07000179,South Oxfordshire,South East,2021,150002
+E07000179,South Oxfordshire,South East,2022,151770
+E07000179,South Oxfordshire,South East,2023,153986
+E07000179,South Oxfordshire,South East,2024,156315
+E07000179,South Oxfordshire,South East,2025,158084
+E07000180,Vale of White Horse,South East,2019,135040
+E07000180,Vale of White Horse,South East,2020,136889
+E07000180,Vale of White Horse,South East,2021,139400
+E07000180,Vale of White Horse,South East,2022,142430
+E07000180,Vale of White Horse,South East,2023,145750
+E07000180,Vale of White Horse,South East,2024,149421
+E07000180,Vale of White Horse,South East,2025,152217
+E07000181,West Oxfordshire,South East,2019,111362
+E07000181,West Oxfordshire,South East,2020,112534
+E07000181,West Oxfordshire,South East,2021,115116
+E07000181,West Oxfordshire,South East,2022,117058
+E07000181,West Oxfordshire,South East,2023,119263
+E07000181,West Oxfordshire,South East,2024,120826
+E07000181,West Oxfordshire,South East,2025,121412
+E07000192,Cannock Chase,West Midlands,2019,98983
+E07000192,Cannock Chase,West Midlands,2020,99565
+E07000192,Cannock Chase,West Midlands,2021,100595
+E07000192,Cannock Chase,West Midlands,2022,101126
+E07000192,Cannock Chase,West Midlands,2023,103070
+E07000192,Cannock Chase,West Midlands,2024,103955
+E07000192,Cannock Chase,West Midlands,2025,104299
+E07000193,East Staffordshire,West Midlands,2019,122052
+E07000193,East Staffordshire,West Midlands,2020,123096
+E07000193,East Staffordshire,West Midlands,2021,124486
+E07000193,East Staffordshire,West Midlands,2022,125987
+E07000193,East Staffordshire,West Midlands,2023,128186
+E07000193,East Staffordshire,West Midlands,2024,130069
+E07000193,East Staffordshire,West Midlands,2025,131541
+E07000194,Lichfield,West Midlands,2019,104179
+E07000194,Lichfield,West Midlands,2020,105008
+E07000194,Lichfield,West Midlands,2021,106883
+E07000194,Lichfield,West Midlands,2022,108243
+E07000194,Lichfield,West Midlands,2023,110161
+E07000194,Lichfield,West Midlands,2024,111710
+E07000194,Lichfield,West Midlands,2025,113270
+E07000195,Newcastle-under-Lyme,West Midlands,2019,125075
+E07000195,Newcastle-under-Lyme,West Midlands,2020,124567
+E07000195,Newcastle-under-Lyme,West Midlands,2021,123039
+E07000195,Newcastle-under-Lyme,West Midlands,2022,125363
+E07000195,Newcastle-under-Lyme,West Midlands,2023,126148
+E07000195,Newcastle-under-Lyme,West Midlands,2024,127474
+E07000195,Newcastle-under-Lyme,West Midlands,2025,128093
+E07000196,South Staffordshire,West Midlands,2019,110478
+E07000196,South Staffordshire,West Midlands,2020,110243
+E07000196,South Staffordshire,West Midlands,2021,110787
+E07000196,South Staffordshire,West Midlands,2022,111567
+E07000196,South Staffordshire,West Midlands,2023,113280
+E07000196,South Staffordshire,West Midlands,2024,114174
+E07000196,South Staffordshire,West Midlands,2025,114811
+E07000197,Stafford,West Midlands,2019,135286
+E07000197,Stafford,West Midlands,2020,135685
+E07000197,Stafford,West Midlands,2021,137201
+E07000197,Stafford,West Midlands,2022,138618
+E07000197,Stafford,West Midlands,2023,140321
+E07000197,Stafford,West Midlands,2024,141610
+E07000197,Stafford,West Midlands,2025,142903
+E07000198,Staffordshire Moorlands,West Midlands,2019,96366
+E07000198,Staffordshire Moorlands,West Midlands,2020,95955
+E07000198,Staffordshire Moorlands,West Midlands,2021,95975
+E07000198,Staffordshire Moorlands,West Midlands,2022,95831
+E07000198,Staffordshire Moorlands,West Midlands,2023,96031
+E07000198,Staffordshire Moorlands,West Midlands,2024,96528
+E07000198,Staffordshire Moorlands,West Midlands,2025,96764
+E07000199,Tamworth,West Midlands,2019,77698
+E07000199,Tamworth,West Midlands,2020,77968
+E07000199,Tamworth,West Midlands,2021,78842
+E07000199,Tamworth,West Midlands,2022,79662
+E07000199,Tamworth,West Midlands,2023,80476
+E07000199,Tamworth,West Midlands,2024,80877
+E07000199,Tamworth,West Midlands,2025,81392
+E07000200,Babergh,East of England,2019,90917
+E07000200,Babergh,East of England,2020,91491
+E07000200,Babergh,East of England,2021,92724
+E07000200,Babergh,East of England,2022,94279
+E07000200,Babergh,East of England,2023,95803
+E07000200,Babergh,East of England,2024,96906
+E07000200,Babergh,East of England,2025,97833
+E07000202,Ipswich,East of England,2019,140809
+E07000202,Ipswich,East of England,2020,139889
+E07000202,Ipswich,East of England,2021,139638
+E07000202,Ipswich,East of England,2022,139581
+E07000202,Ipswich,East of England,2023,139698
+E07000202,Ipswich,East of England,2024,140042
+E07000202,Ipswich,East of England,2025,139457
+E07000203,Mid Suffolk,East of England,2019,100840
+E07000203,Mid Suffolk,East of England,2020,101570
+E07000203,Mid Suffolk,East of England,2021,103398
+E07000203,Mid Suffolk,East of England,2022,105678
+E07000203,Mid Suffolk,East of England,2023,108145
+E07000203,Mid Suffolk,East of England,2024,110775
+E07000203,Mid Suffolk,East of England,2025,113047
+E07000207,Elmbridge,South East,2019,137098
+E07000207,Elmbridge,South East,2020,138098
+E07000207,Elmbridge,South East,2021,139453
+E07000207,Elmbridge,South East,2022,140629
+E07000207,Elmbridge,South East,2023,141426
+E07000207,Elmbridge,South East,2024,141985
+E07000207,Elmbridge,South East,2025,142484
+E07000208,Epsom and Ewell,South East,2019,80685
+E07000208,Epsom and Ewell,South East,2020,81197
+E07000208,Epsom and Ewell,South East,2021,81006
+E07000208,Epsom and Ewell,South East,2022,81404
+E07000208,Epsom and Ewell,South East,2023,82653
+E07000208,Epsom and Ewell,South East,2024,83179
+E07000208,Epsom and Ewell,South East,2025,83370
+E07000209,Guildford,South East,2019,142328
+E07000209,Guildford,South East,2020,142732
+E07000209,Guildford,South East,2021,144013
+E07000209,Guildford,South East,2022,146389
+E07000209,Guildford,South East,2023,149576
+E07000209,Guildford,South East,2024,151682
+E07000209,Guildford,South East,2025,152148
+E07000210,Mole Valley,South East,2019,86762
+E07000210,Mole Valley,South East,2020,86924
+E07000210,Mole Valley,South East,2021,87599
+E07000210,Mole Valley,South East,2022,87910
+E07000210,Mole Valley,South East,2023,88523
+E07000210,Mole Valley,South East,2024,88541
+E07000210,Mole Valley,South East,2025,88808
+E07000211,Reigate and Banstead,South East,2019,149048
+E07000211,Reigate and Banstead,South East,2020,149545
+E07000211,Reigate and Banstead,South East,2021,151497
+E07000211,Reigate and Banstead,South East,2022,153765
+E07000211,Reigate and Banstead,South East,2023,156565
+E07000211,Reigate and Banstead,South East,2024,158579
+E07000211,Reigate and Banstead,South East,2025,159413
+E07000212,Runnymede,South East,2019,86660
+E07000212,Runnymede,South East,2020,87200
+E07000212,Runnymede,South East,2021,87830
+E07000212,Runnymede,South East,2022,89320
+E07000212,Runnymede,South East,2023,91422
+E07000212,Runnymede,South East,2024,92321
+E07000212,Runnymede,South East,2025,93013
+E07000213,Spelthorne,South East,2019,102062
+E07000213,Spelthorne,South East,2020,102304
+E07000213,Spelthorne,South East,2021,103036
+E07000213,Spelthorne,South East,2022,103700
+E07000213,Spelthorne,South East,2023,104701
+E07000213,Spelthorne,South East,2024,106453
+E07000213,Spelthorne,South East,2025,107188
+E07000214,Surrey Heath,South East,2019,90544
+E07000214,Surrey Heath,South East,2020,90457
+E07000214,Surrey Heath,South East,2021,90653
+E07000214,Surrey Heath,South East,2022,91490
+E07000214,Surrey Heath,South East,2023,93186
+E07000214,Surrey Heath,South East,2024,94276
+E07000214,Surrey Heath,South East,2025,95094
+E07000215,Tandridge,South East,2019,86923
+E07000215,Tandridge,South East,2020,87248
+E07000215,Tandridge,South East,2021,88127
+E07000215,Tandridge,South East,2022,88834
+E07000215,Tandridge,South East,2023,89771
+E07000215,Tandridge,South East,2024,90058
+E07000215,Tandridge,South East,2025,90322
+E07000216,Waverley,South East,2019,125691
+E07000216,Waverley,South East,2020,126260
+E07000216,Waverley,South East,2021,128880
+E07000216,Waverley,South East,2022,130464
+E07000216,Waverley,South East,2023,133183
+E07000216,Waverley,South East,2024,134737
+E07000216,Waverley,South East,2025,137218
+E07000217,Woking,South East,2019,104423
+E07000217,Woking,South East,2020,103882
+E07000217,Woking,South East,2021,103900
+E07000217,Woking,South East,2022,104598
+E07000217,Woking,South East,2023,105439
+E07000217,Woking,South East,2024,105981
+E07000217,Woking,South East,2025,106197
+E07000218,North Warwickshire,West Midlands,2019,64383
+E07000218,North Warwickshire,West Midlands,2020,64271
+E07000218,North Warwickshire,West Midlands,2021,65338
+E07000218,North Warwickshire,West Midlands,2022,66020
+E07000218,North Warwickshire,West Midlands,2023,66350
+E07000218,North Warwickshire,West Midlands,2024,67045
+E07000218,North Warwickshire,West Midlands,2025,67688
+E07000219,Nuneaton and Bedworth,West Midlands,2019,132953
+E07000219,Nuneaton and Bedworth,West Midlands,2020,133688
+E07000219,Nuneaton and Bedworth,West Midlands,2021,134303
+E07000219,Nuneaton and Bedworth,West Midlands,2022,135696
+E07000219,Nuneaton and Bedworth,West Midlands,2023,138525
+E07000219,Nuneaton and Bedworth,West Midlands,2024,141554
+E07000219,Nuneaton and Bedworth,West Midlands,2025,144042
+E07000220,Rugby,West Midlands,2019,110998
+E07000220,Rugby,West Midlands,2020,112672
+E07000220,Rugby,West Midlands,2021,114835
+E07000220,Rugby,West Midlands,2022,116812
+E07000220,Rugby,West Midlands,2023,119644
+E07000220,Rugby,West Midlands,2024,122666
+E07000220,Rugby,West Midlands,2025,125594
+E07000221,Stratford-on-Avon,West Midlands,2019,129816
+E07000221,Stratford-on-Avon,West Midlands,2020,131979
+E07000221,Stratford-on-Avon,West Midlands,2021,135946
+E07000221,Stratford-on-Avon,West Midlands,2022,138797
+E07000221,Stratford-on-Avon,West Midlands,2023,143080
+E07000221,Stratford-on-Avon,West Midlands,2024,146196
+E07000221,Stratford-on-Avon,West Midlands,2025,148772
+E07000222,Warwick,West Midlands,2019,146005
+E07000222,Warwick,West Midlands,2020,146643
+E07000222,Warwick,West Midlands,2021,148693
+E07000222,Warwick,West Midlands,2022,151860
+E07000222,Warwick,West Midlands,2023,153666
+E07000222,Warwick,West Midlands,2024,155541
+E07000222,Warwick,West Midlands,2025,157925
+E07000223,Adur,South East,2019,64580
+E07000223,Adur,South East,2020,64550
+E07000223,Adur,South East,2021,64632
+E07000223,Adur,South East,2022,64735
+E07000223,Adur,South East,2023,64606
+E07000223,Adur,South East,2024,64736
+E07000223,Adur,South East,2025,64802
+E07000224,Arun,South East,2019,163310
+E07000224,Arun,South East,2020,163661
+E07000224,Arun,South East,2021,165219
+E07000224,Arun,South East,2022,166610
+E07000224,Arun,South East,2023,168733
+E07000224,Arun,South East,2024,170692
+E07000224,Arun,South East,2025,172326
+E07000225,Chichester,South East,2019,122815
+E07000225,Chichester,South East,2020,123032
+E07000225,Chichester,South East,2021,124517
+E07000225,Chichester,South East,2022,126318
+E07000225,Chichester,South East,2023,128114
+E07000225,Chichester,South East,2024,129206
+E07000225,Chichester,South East,2025,130224
+E07000226,Crawley,South East,2019,117144
+E07000226,Crawley,South East,2020,117793
+E07000226,Crawley,South East,2021,118607
+E07000226,Crawley,South East,2022,120049
+E07000226,Crawley,South East,2023,122643
+E07000226,Crawley,South East,2024,123758
+E07000226,Crawley,South East,2025,124462
+E07000227,Horsham,South East,2019,142932
+E07000227,Horsham,South East,2020,144377
+E07000227,Horsham,South East,2021,147500
+E07000227,Horsham,South East,2022,148682
+E07000227,Horsham,South East,2023,149550
+E07000227,Horsham,South East,2024,151071
+E07000227,Horsham,South East,2025,152016
+E07000228,Mid Sussex,South East,2019,150027
+E07000228,Mid Sussex,South East,2020,150877
+E07000228,Mid Sussex,South East,2021,152919
+E07000228,Mid Sussex,South East,2022,155021
+E07000228,Mid Sussex,South East,2023,158226
+E07000228,Mid Sussex,South East,2024,161122
+E07000228,Mid Sussex,South East,2025,163566
+E07000229,Worthing,South East,2019,110932
+E07000229,Worthing,South East,2020,111064
+E07000229,Worthing,South East,2021,111654
+E07000229,Worthing,South East,2022,111993
+E07000229,Worthing,South East,2023,112707
+E07000229,Worthing,South East,2024,113515
+E07000229,Worthing,South East,2025,113844
+E07000234,Bromsgrove,West Midlands,2019,98339
+E07000234,Bromsgrove,West Midlands,2020,98837
+E07000234,Bromsgrove,West Midlands,2021,99449
+E07000234,Bromsgrove,West Midlands,2022,100135
+E07000234,Bromsgrove,West Midlands,2023,100880
+E07000234,Bromsgrove,West Midlands,2024,101413
+E07000234,Bromsgrove,West Midlands,2025,101973
+E07000235,Malvern Hills,West Midlands,2019,77872
+E07000235,Malvern Hills,West Midlands,2020,78288
+E07000235,Malvern Hills,West Midlands,2021,79969
+E07000235,Malvern Hills,West Midlands,2022,81079
+E07000235,Malvern Hills,West Midlands,2023,82047
+E07000235,Malvern Hills,West Midlands,2024,83262
+E07000235,Malvern Hills,West Midlands,2025,84380
+E07000236,Redditch,West Midlands,2019,86307
+E07000236,Redditch,West Midlands,2020,86561
+E07000236,Redditch,West Midlands,2021,86981
+E07000236,Redditch,West Midlands,2022,87237
+E07000236,Redditch,West Midlands,2023,87489
+E07000236,Redditch,West Midlands,2024,87728
+E07000236,Redditch,West Midlands,2025,87548
+E07000237,Worcester,West Midlands,2019,105137
+E07000237,Worcester,West Midlands,2020,104399
+E07000237,Worcester,West Midlands,2021,103628
+E07000237,Worcester,West Midlands,2022,104218
+E07000237,Worcester,West Midlands,2023,105457
+E07000237,Worcester,West Midlands,2024,106566
+E07000237,Worcester,West Midlands,2025,106954
+E07000238,Wychavon,West Midlands,2019,129003
+E07000238,Wychavon,West Midlands,2020,130419
+E07000238,Wychavon,West Midlands,2021,133084
+E07000238,Wychavon,West Midlands,2022,134575
+E07000238,Wychavon,West Midlands,2023,136959
+E07000238,Wychavon,West Midlands,2024,138187
+E07000238,Wychavon,West Midlands,2025,139175
+E07000239,Wyre Forest,West Midlands,2019,101592
+E07000239,Wyre Forest,West Midlands,2020,101315
+E07000239,Wyre Forest,West Midlands,2021,101791
+E07000239,Wyre Forest,West Midlands,2022,102243
+E07000239,Wyre Forest,West Midlands,2023,102965
+E07000239,Wyre Forest,West Midlands,2024,103558
+E07000239,Wyre Forest,West Midlands,2025,104179
+E07000240,St Albans,East of England,2019,148058
+E07000240,St Albans,East of England,2020,148555
+E07000240,St Albans,East of England,2021,148624
+E07000240,St Albans,East of England,2022,148652
+E07000240,St Albans,East of England,2023,149694
+E07000240,St Albans,East of England,2024,150722
+E07000240,St Albans,East of England,2025,150757
+E07000241,Welwyn Hatfield,East of England,2019,119180
+E07000241,Welwyn Hatfield,East of England,2020,119806
+E07000241,Welwyn Hatfield,East of England,2021,119747
+E07000241,Welwyn Hatfield,East of England,2022,120571
+E07000241,Welwyn Hatfield,East of England,2023,122047
+E07000241,Welwyn Hatfield,East of England,2024,123051
+E07000241,Welwyn Hatfield,East of England,2025,121748
+E07000242,East Hertfordshire,East of England,2019,147335
+E07000242,East Hertfordshire,East of England,2020,149027
+E07000242,East Hertfordshire,East of England,2021,150662
+E07000242,East Hertfordshire,East of England,2022,151878
+E07000242,East Hertfordshire,East of England,2023,153874
+E07000242,East Hertfordshire,East of England,2024,156766
+E07000242,East Hertfordshire,East of England,2025,158033
+E07000243,Stevenage,East of England,2019,89541
+E07000243,Stevenage,East of England,2020,89755
+E07000243,Stevenage,East of England,2021,89360
+E07000243,Stevenage,East of England,2022,89592
+E07000243,Stevenage,East of England,2023,90330
+E07000243,Stevenage,East of England,2024,91234
+E07000243,Stevenage,East of England,2025,92081
+E07000244,East Suffolk,East of England,2019,245052
+E07000244,East Suffolk,East of England,2020,245482
+E07000244,East Suffolk,East of England,2021,246776
+E07000244,East Suffolk,East of England,2022,247177
+E07000244,East Suffolk,East of England,2023,248519
+E07000244,East Suffolk,East of England,2024,249581
+E07000244,East Suffolk,East of England,2025,250106
+E07000245,West Suffolk,East of England,2019,179703
+E07000245,West Suffolk,East of England,2020,178236
+E07000245,West Suffolk,East of England,2021,180813
+E07000245,West Suffolk,East of England,2022,182319
+E07000245,West Suffolk,East of England,2023,186052
+E07000245,West Suffolk,East of England,2024,188197
+E07000245,West Suffolk,East of England,2025,189407
+E08000001,Bolton,North West,2019,294888
+E08000001,Bolton,North West,2020,295712
+E08000001,Bolton,North West,2021,296169
+E08000001,Bolton,North West,2022,299591
+E08000001,Bolton,North West,2023,304761
+E08000001,Bolton,North West,2024,308904
+E08000001,Bolton,North West,2025,309732
+E08000002,Bury,North West,2019,193763
+E08000002,Bury,North West,2020,193604
+E08000002,Bury,North West,2021,193866
+E08000002,Bury,North West,2022,194740
+E08000002,Bury,North West,2023,196160
+E08000002,Bury,North West,2024,198136
+E08000002,Bury,North West,2025,199271
+E08000003,Manchester,North West,2019,545947
+E08000003,Manchester,North West,2020,547340
+E08000003,Manchester,North West,2021,550630
+E08000003,Manchester,North West,2022,569260
+E08000003,Manchester,North West,2023,581416
+E08000003,Manchester,North West,2024,588597
+E08000003,Manchester,North West,2025,588256
+E08000004,Oldham,North West,2019,242077
+E08000004,Oldham,North West,2020,242181
+E08000004,Oldham,North West,2021,242003
+E08000004,Oldham,North West,2022,244584
+E08000004,Oldham,North West,2023,247251
+E08000004,Oldham,North West,2024,250725
+E08000004,Oldham,North West,2025,251915
+E08000005,Rochdale,North West,2019,222042
+E08000005,Rochdale,North West,2020,223024
+E08000005,Rochdale,North West,2021,224127
+E08000005,Rochdale,North West,2022,227532
+E08000005,Rochdale,North West,2023,230729
+E08000005,Rochdale,North West,2024,234919
+E08000005,Rochdale,North West,2025,237641
+E08000006,Salford,North West,2019,263611
+E08000006,Salford,North West,2020,266090
+E08000006,Salford,North West,2021,270866
+E08000006,Salford,North West,2022,279964
+E08000006,Salford,North West,2023,286990
+E08000006,Salford,North West,2024,293508
+E08000006,Salford,North West,2025,297004
+E08000007,Stockport,North West,2019,293172
+E08000007,Stockport,North West,2020,293851
+E08000007,Stockport,North West,2021,295268
+E08000007,Stockport,North West,2022,296914
+E08000007,Stockport,North West,2023,299373
+E08000007,Stockport,North West,2024,302184
+E08000007,Stockport,North West,2025,304879
+E08000008,Tameside,North West,2019,229952
+E08000008,Tameside,North West,2020,230521
+E08000008,Tameside,North West,2021,231220
+E08000008,Tameside,North West,2022,233089
+E08000008,Tameside,North West,2023,235650
+E08000008,Tameside,North West,2024,238895
+E08000008,Tameside,North West,2025,240822
+E08000009,Trafford,North West,2019,236121
+E08000009,Trafford,North West,2020,235937
+E08000009,Trafford,North West,2021,235586
+E08000009,Trafford,North West,2022,236599
+E08000009,Trafford,North West,2023,238189
+E08000009,Trafford,North West,2024,239618
+E08000009,Trafford,North West,2025,240981
+E08000010,Wigan,North West,2019,326386
+E08000010,Wigan,North West,2020,327850
+E08000010,Wigan,North West,2021,329796
+E08000010,Wigan,North West,2022,334538
+E08000010,Wigan,North West,2023,339755
+E08000010,Wigan,North West,2024,344245
+E08000010,Wigan,North West,2025,347089
+E08000011,Knowsley,North West,2019,151793
+E08000011,Knowsley,North West,2020,153408
+E08000011,Knowsley,North West,2021,154978
+E08000011,Knowsley,North West,2022,157023
+E08000011,Knowsley,North West,2023,159191
+E08000011,Knowsley,North West,2024,161714
+E08000011,Knowsley,North West,2025,163723
+E08000012,Liverpool,North West,2019,484687
+E08000012,Liverpool,North West,2020,483348
+E08000012,Liverpool,North West,2021,485022
+E08000012,Liverpool,North West,2022,493854
+E08000012,Liverpool,North West,2023,503198
+E08000012,Liverpool,North West,2024,508202
+E08000012,Liverpool,North West,2025,507915
+E08000013,St. Helens,North West,2019,181541
+E08000013,St. Helens,North West,2020,182102
+E08000013,St. Helens,North West,2021,183394
+E08000013,St. Helens,North West,2022,184858
+E08000013,St. Helens,North West,2023,186659
+E08000013,St. Helens,North West,2024,188397
+E08000013,St. Helens,North West,2025,189890
+E08000014,Sefton,North West,2019,278908
+E08000014,Sefton,North West,2020,278621
+E08000014,Sefton,North West,2021,279693
+E08000014,Sefton,North West,2022,280956
+E08000014,Sefton,North West,2023,283078
+E08000014,Sefton,North West,2024,285298
+E08000014,Sefton,North West,2025,287583
+E08000015,Wirral,North West,2019,320732
+E08000015,Wirral,North West,2020,320249
+E08000015,Wirral,North West,2021,320631
+E08000015,Wirral,North West,2022,322411
+E08000015,Wirral,North West,2023,325228
+E08000015,Wirral,North West,2024,328209
+E08000015,Wirral,North West,2025,329896
+E08000017,Doncaster,Yorkshire and The Humber,2019,308438
+E08000017,Doncaster,Yorkshire and The Humber,2020,308185
+E08000017,Doncaster,Yorkshire and The Humber,2021,308697
+E08000017,Doncaster,Yorkshire and The Humber,2022,311700
+E08000017,Doncaster,Yorkshire and The Humber,2023,315698
+E08000017,Doncaster,Yorkshire and The Humber,2024,320248
+E08000017,Doncaster,Yorkshire and The Humber,2025,323016
+E08000018,Rotherham,Yorkshire and The Humber,2019,265991
+E08000018,Rotherham,Yorkshire and The Humber,2020,265593
+E08000018,Rotherham,Yorkshire and The Humber,2021,266173
+E08000018,Rotherham,Yorkshire and The Humber,2022,268599
+E08000018,Rotherham,Yorkshire and The Humber,2023,272516
+E08000018,Rotherham,Yorkshire and The Humber,2024,276332
+E08000018,Rotherham,Yorkshire and The Humber,2025,279161
+E08000021,Newcastle upon Tyne,North East,2019,297087
+E08000021,Newcastle upon Tyne,North East,2020,298426
+E08000021,Newcastle upon Tyne,North East,2021,298545
+E08000021,Newcastle upon Tyne,North East,2022,304837
+E08000021,Newcastle upon Tyne,North East,2023,313354
+E08000021,Newcastle upon Tyne,North East,2024,318852
+E08000021,Newcastle upon Tyne,North East,2025,320838
+E08000022,North Tyneside,North East,2019,207294
+E08000022,North Tyneside,North East,2020,208015
+E08000022,North Tyneside,North East,2021,209128
+E08000022,North Tyneside,North East,2022,210444
+E08000022,North Tyneside,North East,2023,212157
+E08000022,North Tyneside,North East,2024,214110
+E08000022,North Tyneside,North East,2025,215401
+E08000023,South Tyneside,North East,2019,148368
+E08000023,South Tyneside,North East,2020,147919
+E08000023,South Tyneside,North East,2021,147919
+E08000023,South Tyneside,North East,2022,148802
+E08000023,South Tyneside,North East,2023,149706
+E08000023,South Tyneside,North East,2024,150736
+E08000023,South Tyneside,North East,2025,151255
+E08000024,Sunderland,North East,2019,274277
+E08000024,Sunderland,North East,2020,273583
+E08000024,Sunderland,North East,2021,274378
+E08000024,Sunderland,North East,2022,277637
+E08000024,Sunderland,North East,2023,282669
+E08000024,Sunderland,North East,2024,286696
+E08000024,Sunderland,North East,2025,287070
+E08000025,Birmingham,West Midlands,2019,1150646
+E08000025,Birmingham,West Midlands,2020,1148692
+E08000025,Birmingham,West Midlands,2021,1143285
+E08000025,Birmingham,West Midlands,2022,1153436
+E08000025,Birmingham,West Midlands,2023,1169606
+E08000025,Birmingham,West Midlands,2024,1182920
+E08000025,Birmingham,West Midlands,2025,1176960
+E08000026,Coventry,West Midlands,2019,343715
+E08000026,Coventry,West Midlands,2020,344702
+E08000026,Coventry,West Midlands,2021,344151
+E08000026,Coventry,West Midlands,2022,352215
+E08000026,Coventry,West Midlands,2023,360269
+E08000026,Coventry,West Midlands,2024,368707
+E08000026,Coventry,West Midlands,2025,364766
+E08000027,Dudley,West Midlands,2019,322090
+E08000027,Dudley,West Midlands,2020,322513
+E08000027,Dudley,West Midlands,2021,323591
+E08000027,Dudley,West Midlands,2022,325265
+E08000027,Dudley,West Midlands,2023,327845
+E08000027,Dudley,West Midlands,2024,331239
+E08000027,Dudley,West Midlands,2025,333941
+E08000028,Sandwell,West Midlands,2019,340198
+E08000028,Sandwell,West Midlands,2020,341436
+E08000028,Sandwell,West Midlands,2021,341895
+E08000028,Sandwell,West Midlands,2022,345718
+E08000028,Sandwell,West Midlands,2023,349541
+E08000028,Sandwell,West Midlands,2024,353270
+E08000028,Sandwell,West Midlands,2025,352918
+E08000029,Solihull,West Midlands,2019,216323
+E08000029,Solihull,West Midlands,2020,216432
+E08000029,Solihull,West Midlands,2021,216677
+E08000029,Solihull,West Midlands,2022,217722
+E08000029,Solihull,West Midlands,2023,219303
+E08000029,Solihull,West Midlands,2024,220299
+E08000029,Solihull,West Midlands,2025,221449
+E08000030,Walsall,West Midlands,2019,284600
+E08000030,Walsall,West Midlands,2020,284578
+E08000030,Walsall,West Midlands,2021,284392
+E08000030,Walsall,West Midlands,2022,286669
+E08000030,Walsall,West Midlands,2023,290545
+E08000030,Walsall,West Midlands,2024,294626
+E08000030,Walsall,West Midlands,2025,295722
+E08000031,Wolverhampton,West Midlands,2019,263519
+E08000031,Wolverhampton,West Midlands,2020,263123
+E08000031,Wolverhampton,West Midlands,2021,264260
+E08000031,Wolverhampton,West Midlands,2022,268886
+E08000031,Wolverhampton,West Midlands,2023,275074
+E08000031,Wolverhampton,West Midlands,2024,280541
+E08000031,Wolverhampton,West Midlands,2025,281434
+E08000032,Bradford,Yorkshire and The Humber,2019,545966
+E08000032,Bradford,Yorkshire and The Humber,2020,547141
+E08000032,Bradford,Yorkshire and The Humber,2021,546839
+E08000032,Bradford,Yorkshire and The Humber,2022,550629
+E08000032,Bradford,Yorkshire and The Humber,2023,556919
+E08000032,Bradford,Yorkshire and The Humber,2024,559818
+E08000032,Bradford,Yorkshire and The Humber,2025,557758
+E08000033,Calderdale,Yorkshire and The Humber,2019,207729
+E08000033,Calderdale,Yorkshire and The Humber,2020,206976
+E08000033,Calderdale,Yorkshire and The Humber,2021,206828
+E08000033,Calderdale,Yorkshire and The Humber,2022,207597
+E08000033,Calderdale,Yorkshire and The Humber,2023,208687
+E08000033,Calderdale,Yorkshire and The Humber,2024,209828
+E08000033,Calderdale,Yorkshire and The Humber,2025,210734
+E08000034,Kirklees,Yorkshire and The Humber,2019,433259
+E08000034,Kirklees,Yorkshire and The Humber,2020,432878
+E08000034,Kirklees,Yorkshire and The Humber,2021,433458
+E08000034,Kirklees,Yorkshire and The Humber,2022,438007
+E08000034,Kirklees,Yorkshire and The Humber,2023,442743
+E08000034,Kirklees,Yorkshire and The Humber,2024,445780
+E08000034,Kirklees,Yorkshire and The Humber,2025,445832
+E08000035,Leeds,Yorkshire and The Humber,2019,804640
+E08000035,Leeds,Yorkshire and The Humber,2020,808443
+E08000035,Leeds,Yorkshire and The Humber,2021,809479
+E08000035,Leeds,Yorkshire and The Humber,2022,819992
+E08000035,Leeds,Yorkshire and The Humber,2023,833035
+E08000035,Leeds,Yorkshire and The Humber,2024,842884
+E08000035,Leeds,Yorkshire and The Humber,2025,840550
+E08000036,Wakefield,Yorkshire and The Humber,2019,348201
+E08000036,Wakefield,Yorkshire and The Humber,2020,350978
+E08000036,Wakefield,Yorkshire and The Humber,2021,353803
+E08000036,Wakefield,Yorkshire and The Humber,2022,357912
+E08000036,Wakefield,Yorkshire and The Humber,2023,362336
+E08000036,Wakefield,Yorkshire and The Humber,2024,366925
+E08000036,Wakefield,Yorkshire and The Humber,2025,369450
+E08000037,Gateshead,North East,2019,198435
+E08000037,Gateshead,North East,2020,197342
+E08000037,Gateshead,North East,2021,196179
+E08000037,Gateshead,North East,2022,198321
+E08000037,Gateshead,North East,2023,199876
+E08000037,Gateshead,North East,2024,201422
+E08000037,Gateshead,North East,2025,202509
+E08000038,Barnsley,Yorkshire and The Humber,2019,243558
+E08000038,Barnsley,Yorkshire and The Humber,2020,244201
+E08000038,Barnsley,Yorkshire and The Humber,2021,244887
+E08000038,Barnsley,Yorkshire and The Humber,2022,246705
+E08000038,Barnsley,Yorkshire and The Humber,2023,248820
+E08000038,Barnsley,Yorkshire and The Humber,2024,251325
+E08000038,Barnsley,Yorkshire and The Humber,2025,252784
+E08000039,Sheffield,Yorkshire and The Humber,2019,556399
+E08000039,Sheffield,Yorkshire and The Humber,2020,555036
+E08000039,Sheffield,Yorkshire and The Humber,2021,555035
+E08000039,Sheffield,Yorkshire and The Humber,2022,565685
+E08000039,Sheffield,Yorkshire and The Humber,2023,575225
+E08000039,Sheffield,Yorkshire and The Humber,2024,580235
+E08000039,Sheffield,Yorkshire and The Humber,2025,579517
+E09000001,City of London,London,2019,8765
+E09000001,City of London,London,2020,8331
+E09000001,City of London,London,2021,8689
+E09000001,City of London,London,2022,12020
+E09000001,City of London,London,2023,14514
+E09000001,City of London,London,2024,15497
+E09000001,City of London,London,2025,15631
+E09000002,Barking and Dagenham,London,2019,218828
+E09000002,Barking and Dagenham,London,2020,219227
+E09000002,Barking and Dagenham,London,2021,218714
+E09000002,Barking and Dagenham,London,2022,221769
+E09000002,Barking and Dagenham,London,2023,227908
+E09000002,Barking and Dagenham,London,2024,234866
+E09000002,Barking and Dagenham,London,2025,238295
+E09000003,Barnet,London,2019,390590
+E09000003,Barnet,London,2020,391046
+E09000003,Barnet,London,2021,388955
+E09000003,Barnet,London,2022,391926
+E09000003,Barnet,London,2023,399842
+E09000003,Barnet,London,2024,406198
+E09000003,Barnet,London,2025,408087
+E09000004,Bexley,London,2019,246622
+E09000004,Bexley,London,2020,246924
+E09000004,Bexley,London,2021,246637
+E09000004,Bexley,London,2022,247977
+E09000004,Bexley,London,2023,252070
+E09000004,Bexley,London,2024,256288
+E09000004,Bexley,London,2025,257103
+E09000005,Brent,London,2019,347424
+E09000005,Brent,London,2020,343988
+E09000005,Brent,London,2021,339248
+E09000005,Brent,London,2022,344163
+E09000005,Brent,London,2023,352153
+E09000005,Brent,London,2024,355398
+E09000005,Brent,London,2025,352201
+E09000006,Bromley,London,2019,331192
+E09000006,Bromley,London,2020,331247
+E09000006,Bromley,London,2021,329899
+E09000006,Bromley,London,2022,330047
+E09000006,Bromley,London,2023,332418
+E09000006,Bromley,London,2024,334641
+E09000006,Bromley,London,2025,336048
+E09000007,Camden,London,2019,217136
+E09000007,Camden,London,2020,214768
+E09000007,Camden,London,2021,210968
+E09000007,Camden,London,2022,219521
+E09000007,Camden,London,2023,220879
+E09000007,Camden,London,2024,220558
+E09000007,Camden,London,2025,216658
+E09000008,Croydon,London,2019,390643
+E09000008,Croydon,London,2020,392101
+E09000008,Croydon,London,2021,390691
+E09000008,Croydon,London,2022,393903
+E09000008,Croydon,London,2023,402011
+E09000008,Croydon,London,2024,408636
+E09000008,Croydon,London,2025,410085
+E09000009,Ealing,London,2019,367284
+E09000009,Ealing,London,2020,367936
+E09000009,Ealing,London,2021,366762
+E09000009,Ealing,London,2022,371951
+E09000009,Ealing,London,2023,381747
+E09000009,Ealing,London,2024,387680
+E09000009,Ealing,London,2025,387072
+E09000010,Enfield,London,2019,335151
+E09000010,Enfield,London,2020,333149
+E09000010,Enfield,London,2021,329876
+E09000010,Enfield,London,2022,328898
+E09000010,Enfield,London,2023,330673
+E09000010,Enfield,London,2024,331421
+E09000010,Enfield,London,2025,329400
+E09000011,Greenwich,London,2019,288205
+E09000011,Greenwich,London,2020,288384
+E09000011,Greenwich,London,2021,289537
+E09000011,Greenwich,London,2022,293348
+E09000011,Greenwich,London,2023,297945
+E09000011,Greenwich,London,2024,301259
+E09000011,Greenwich,London,2025,301225
+E09000012,Hackney,London,2019,265825
+E09000012,Hackney,London,2020,263782
+E09000012,Hackney,London,2021,260082
+E09000012,Hackney,London,2022,263254
+E09000012,Hackney,London,2023,267493
+E09000012,Hackney,London,2024,268651
+E09000012,Hackney,London,2025,266241
+E09000013,Hammersmith and Fulham,London,2019,188562
+E09000013,Hammersmith and Fulham,London,2020,186555
+E09000013,Hammersmith and Fulham,London,2021,183310
+E09000013,Hammersmith and Fulham,London,2022,187187
+E09000013,Hammersmith and Fulham,London,2023,189683
+E09000013,Hammersmith and Fulham,London,2024,190803
+E09000013,Hammersmith and Fulham,London,2025,190216
+E09000014,Haringey,London,2019,273716
+E09000014,Haringey,London,2020,269534
+E09000014,Haringey,London,2021,264317
+E09000014,Haringey,London,2022,264831
+E09000014,Haringey,London,2023,267204
+E09000014,Haringey,London,2024,268524
+E09000014,Haringey,London,2025,266218
+E09000015,Harrow,London,2019,262065
+E09000015,Harrow,London,2020,262281
+E09000015,Harrow,London,2021,261159
+E09000015,Harrow,London,2022,263123
+E09000015,Harrow,London,2023,267893
+E09000015,Harrow,London,2024,270987
+E09000015,Harrow,London,2025,272612
+E09000016,Havering,London,2019,261296
+E09000016,Havering,London,2020,261906
+E09000016,Havering,London,2021,262086
+E09000016,Havering,London,2022,265111
+E09000016,Havering,London,2023,270756
+E09000016,Havering,London,2024,277042
+E09000016,Havering,London,2025,280787
+E09000017,Hillingdon,London,2019,305641
+E09000017,Hillingdon,London,2020,306460
+E09000017,Hillingdon,London,2021,305107
+E09000017,Hillingdon,London,2022,312493
+E09000017,Hillingdon,London,2023,322383
+E09000017,Hillingdon,London,2024,327886
+E09000017,Hillingdon,London,2025,326671
+E09000018,Hounslow,London,2019,289652
+E09000018,Hounslow,London,2020,289773
+E09000018,Hounslow,London,2021,288164
+E09000018,Hounslow,London,2022,290151
+E09000018,Hounslow,London,2023,297085
+E09000018,Hounslow,London,2024,300047
+E09000018,Hounslow,London,2025,299486
+E09000019,Islington,London,2019,221994
+E09000019,Islington,London,2020,221018
+E09000019,Islington,London,2021,217050
+E09000019,Islington,London,2022,221663
+E09000019,Islington,London,2023,225529
+E09000019,Islington,London,2024,226183
+E09000019,Islington,London,2025,224551
+E09000020,Kensington and Chelsea,London,2019,146805
+E09000020,Kensington and Chelsea,London,2020,144874
+E09000020,Kensington and Chelsea,London,2021,144266
+E09000020,Kensington and Chelsea,London,2022,147887
+E09000020,Kensington and Chelsea,London,2023,149049
+E09000020,Kensington and Chelsea,London,2024,147255
+E09000020,Kensington and Chelsea,London,2025,145734
+E09000021,Kingston upon Thames,London,2019,169797
+E09000021,Kingston upon Thames,London,2020,169770
+E09000021,Kingston upon Thames,London,2021,167992
+E09000021,Kingston upon Thames,London,2022,169429
+E09000021,Kingston upon Thames,London,2023,171356
+E09000021,Kingston upon Thames,London,2024,172964
+E09000021,Kingston upon Thames,London,2025,172761
+E09000022,Lambeth,London,2019,329513
+E09000022,Lambeth,London,2020,325527
+E09000022,Lambeth,London,2021,317691
+E09000022,Lambeth,London,2022,318862
+E09000022,Lambeth,London,2023,320532
+E09000022,Lambeth,London,2024,318864
+E09000022,Lambeth,London,2025,314298
+E09000023,Lewisham,London,2019,305906
+E09000023,Lewisham,London,2020,304169
+E09000023,Lewisham,London,2021,300013
+E09000023,Lewisham,London,2022,300122
+E09000023,Lewisham,London,2023,301374
+E09000023,Lewisham,London,2024,302432
+E09000023,Lewisham,London,2025,301037
+E09000024,Merton,London,2019,217219
+E09000024,Merton,London,2020,217101
+E09000024,Merton,London,2021,215426
+E09000024,Merton,London,2022,216028
+E09000024,Merton,London,2023,218697
+E09000024,Merton,London,2024,220020
+E09000024,Merton,London,2025,218891
+E09000025,Newham,London,2019,349786
+E09000025,Newham,London,2020,350025
+E09000025,Newham,London,2021,351256
+E09000025,Newham,London,2022,360868
+E09000025,Newham,London,2023,373886
+E09000025,Newham,London,2024,379479
+E09000025,Newham,London,2025,376542
+E09000026,Redbridge,London,2019,311780
+E09000026,Redbridge,London,2020,311750
+E09000026,Redbridge,London,2021,310130
+E09000026,Redbridge,London,2022,313152
+E09000026,Redbridge,London,2023,318749
+E09000026,Redbridge,London,2024,323006
+E09000026,Redbridge,London,2025,321829
+E09000027,Richmond upon Thames,London,2019,198185
+E09000027,Richmond upon Thames,London,2020,197797
+E09000027,Richmond upon Thames,London,2021,195315
+E09000027,Richmond upon Thames,London,2022,195674
+E09000027,Richmond upon Thames,London,2023,196764
+E09000027,Richmond upon Thames,London,2024,196975
+E09000027,Richmond upon Thames,London,2025,196713
+E09000028,Southwark,London,2019,312591
+E09000028,Southwark,London,2020,312055
+E09000028,Southwark,London,2021,306762
+E09000028,Southwark,London,2022,311089
+E09000028,Southwark,London,2023,316080
+E09000028,Southwark,London,2024,317058
+E09000028,Southwark,London,2025,312366
+E09000029,Sutton,London,2019,208516
+E09000029,Sutton,London,2020,209921
+E09000029,Sutton,London,2021,209617
+E09000029,Sutton,London,2022,210281
+E09000029,Sutton,London,2023,212059
+E09000029,Sutton,London,2024,213672
+E09000029,Sutton,London,2025,213972
+E09000030,Tower Hamlets,London,2019,305066
+E09000030,Tower Hamlets,London,2020,306780
+E09000030,Tower Hamlets,London,2021,312715
+E09000030,Tower Hamlets,London,2022,327674
+E09000030,Tower Hamlets,London,2023,333985
+E09000030,Tower Hamlets,London,2024,336153
+E09000030,Tower Hamlets,London,2025,334240
+E09000031,Waltham Forest,London,2019,281015
+E09000031,Waltham Forest,London,2020,279527
+E09000031,Waltham Forest,London,2021,278147
+E09000031,Waltham Forest,London,2022,278274
+E09000031,Waltham Forest,London,2023,281983
+E09000031,Waltham Forest,London,2024,283782
+E09000031,Waltham Forest,London,2025,283713
+E09000032,Wandsworth,London,2019,334558
+E09000032,Wandsworth,London,2020,333678
+E09000032,Wandsworth,London,2021,328429
+E09000032,Wandsworth,London,2022,331675
+E09000032,Wandsworth,London,2023,335863
+E09000032,Wandsworth,London,2024,339727
+E09000032,Wandsworth,London,2025,339859
+E09000033,Westminster,London,2019,208415
+E09000033,Westminster,London,2020,205624
+E09000033,Westminster,London,2021,205759
+E09000033,Westminster,London,2022,213009
+E09000033,Westminster,London,2023,216343
+E09000033,Westminster,London,2024,215694
+E09000033,Westminster,London,2025,212367
