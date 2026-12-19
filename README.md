@@ -37,13 +37,13 @@ See [DATA_NOTES.md](DATA_NOTES.md) for full details of files, cleaning and gaps.
 
 ## Tools
 
-- **Python (pandas)**: cleaning raw GOV.UK/ONS spreadsheets into long-format CSVs ([scripts/clean_data.py](scripts/clean_data.py))
+- **Power Query (Power BI)**: cleaned every raw GOV.UK/ONS spreadsheet by hand in the Power Query editor ([Powerbi/data_cleaning.pbix](Powerbi/data_cleaning.pbix)), with totals checked against published figures
 - **MySQL**: star schema, data import, analytical queries (joins, CTEs, window functions `LAG` / `FIRST_VALUE`, aggregation) and a reporting view
 - **Power BI**: data model, DAX measures and a 5-page interactive dashboard
 
 ## Method
 
-1. **Clean**: removed headers, notes and totals; converted suppressed markers (`..`, `[x]`) to blanks; mapped old council codes to 2025 boundaries (e.g. Cumbria, North Yorkshire, Somerset mergers); reshaped to one row per council per year, joined on ONS `la_code`.
+1. **Clean (Power Query)**: removed headers, notes and totals; converted suppressed markers (`..`, `[x]`) to blanks; mapped old council codes to 2025 boundaries (e.g. Cumbria, North Yorkshire, Somerset mergers); reshaped to one row per council per year, joined on ONS `la_code`. The clean CSVs were first produced with AI assistance. I then rebuilt every table manually in Power Query (2020–2025) and confirmed that the England totals match (e.g. 2025 waiting list 1,340,401; temporary accommodation 115,431).
 2. **SQL**: created a star schema (`dim_local_authority` + 5 fact tables), loaded the data, wrote one query per question, and built `vw_housing_pressure`, which joins everything and calculates rates (waiting per 1,000 people, homes delivered per 100 waiting, year-on-year change).
 3. **Power BI**: loaded the view output, added a year dimension, relationships and DAX measures (totals, rates, YoY %), and built five pages: Overview, Demand, Supply, Pressure, and Key findings, with year, region and council type filters.
 
@@ -86,9 +86,9 @@ See [DATA_NOTES.md](DATA_NOTES.md) for full details of files, cleaning and gaps.
 ```
 data/raw/        original downloads (unedited)
 data/clean/      cleaned CSVs used in SQL
-scripts/         Python cleaning script
+data/raw_xlsx/   .xlsx copies used by Power Query (Power BI cannot read .ods; homelessness tables one file per year)
 sql/             MySQL scripts (00–03 setup, q1–q6 analysis)
-Powerbi/         housing_dashboard.pbix
+Powerbi/         housing_dashboard.pbix (dashboard), data_cleaning.pbix (Power Query cleaning)
 images/          dashboard screenshots
 ```
 

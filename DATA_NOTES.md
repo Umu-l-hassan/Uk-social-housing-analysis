@@ -1,97 +1,68 @@
-# Social Housing Demand and Supply Across English Councils
+# Data notes: social housing demand and supply, England
 
-Analysis of social housing waiting lists, housing supply, population and homelessness across all 296 local authorities in England (2020–2025), using **MySQL** and **Power BI**.
+Downloaded 13 December 2026 from official GOV.UK (MHCLG) and ONS pages. Covers all 296 local authorities in England, using **2025 council boundaries**. `la_code` (E06/E07/E08/E09) is the join key in every file.
 
-![Housing Overview](images/page1_overview.png)
+## Folder layout
 
-## Business problem
+```
+data/raw/      original files, unedited
+data/clean/    long-format CSVs, one row per council per year
+data/raw_xlsx/  .xlsx copies of the raw files for Power Query (Power BI cannot open .ods).
+                homelessness_annual/ and homelessness_march/ hold one sheet per year (A1 and TA1)
+Powerbi/data_cleaning.pbix   the manual Power Query cleaning of every table (2020-2025)
+```
 
-Local councils must house households in need, but demand for social housing often exceeds the homes available. Councils need to know where demand is highest, whether supply is keeping pace, which areas face the most pressure, and what to prioritise.
+## Sources (raw files)
 
-## Objective
-
-Use public data to find the gaps between social housing demand and supply across English local authorities, and give evidence-based recommendations to support council housing decisions.
-
-## Analytical questions
-
-| # | Question | Visual | SQL |
+| Folder | File | Source page | What it gives |
 |---|---|---|---|
-| 1 | Which councils have the highest waiting lists? | Bar chart | [q1](sql/q1_top_waiting_lists.sql) |
-| 2 | How has demand changed over five years? | Line chart | [q2](sql/q2_demand_change_5_years.sql) |
-| 3 | Which councils have the largest demand–supply gap? | Comparison chart | [q3](sql/q3_demand_supply_gap.sql) |
-| 4 | Are councils delivering enough affordable homes relative to demand? | Scatter plot | [q4](sql/q4_supply_relative_to_demand.sql) |
-| 5 | Which regions face the greatest housing pressure? | Map | [q5](sql/q5_regional_pressure.sql) |
-| 6 | Is homelessness rising alongside demand? | Trend comparison | [q6](sql/q6_homelessness_vs_demand.sql) |
+| waiting_list | Live_Table_600.ods | [Live tables on rents, lettings and tenancies](https://www.gov.uk/government/statistical-data-sets/live-tables-on-rents-lettings-and-tenancies) | Households on housing registers (waiting lists), from the LAHS returns |
+| stock | LiveTable100.ods | [Live tables on dwelling stock](https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants) | Dwellings by tenure: council owned, housing association (PRP), total |
+| affordable_supply | Live_Table_1011.xlsx, AHS_199192_to_202526_open_data.csv | [Live tables on affordable housing supply](https://www.gov.uk/government/statistical-data-sets/live-tables-on-affordable-housing-supply) | Affordable homes delivered by tenure. The clean file uses the open data CSV, which holds the same numbers as Table 1011 in a tidy format |
+| population | mye25tablesew.xlsx (sheet MYE4) | [ONS population estimates for England and Wales](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/estimatesofthepopulationforenglandandwales) | Mid-year population, mid-2011 to mid-2025 |
+| homelessness | Detailed LA annual files, 2019-20 to 2024-25 (table A1) | [Statutory homelessness live tables](https://www.gov.uk/government/statistical-data-sets/live-tables-on-homelessness) | Households assessed, and households owed a prevention or relief duty |
+| homelessness_ta | Detailed LA quarterly files for each January to March quarter, 2020 to 2026 (table TA1) | same page | Households in temporary accommodation at 31 March |
 
-## Data sources
+## Clean files
 
-| Dataset | Source | Used for |
+| File | Years | Columns |
 |---|---|---|
-| Live Table 600 (LAHS) | [MHCLG – rents, lettings and tenancies](https://www.gov.uk/government/statistical-data-sets/live-tables-on-rents-lettings-and-tenancies) | Households on waiting lists |
-| Live Table 100 | [MHCLG – dwelling stock](https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants) | Council and housing association stock |
-| Live Table 1011 / open data | [MHCLG – affordable housing supply](https://www.gov.uk/government/statistical-data-sets/live-tables-on-affordable-housing-supply) | Affordable homes completed |
-| Mid-year population estimates | [ONS](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/estimatesofthepopulationforenglandandwales) | Population |
-| Statutory homelessness detailed LA tables | [MHCLG – homelessness](https://www.gov.uk/government/statistical-data-sets/live-tables-on-homelessness) | Homelessness assessments and temporary accommodation |
+| dim_local_authority.csv | n/a | la_code, la_name, region_code, region_name, la_type |
+| fact_waiting_list.csv | 2019 to 2026 | households_on_waiting_list |
+| fact_social_stock.csv | 2019 to 2025 | la_owned_stock, prp_stock, social_stock_total, total_dwellings, social_stock_pct |
+| fact_affordable_supply.csv | 2020 to 2026 | financial_year, affordable_completions_total, social_and_affordable_rent_completions, then completions by tenure |
+| fact_population.csv | 2019 to 2025 | population |
+| fact_homelessness.csv | 2020 to 2026 | financial_year, households_assessed, households_owed_duty, households_in_temporary_accommodation |
+| vw_housing_pressure.csv | 2020 to 2025 | Output of the SQL view vw_housing_pressure, exported for Power BI |
 
-See [DATA_NOTES.md](DATA_NOTES.md) for full details of files, cleaning and gaps.
+Each fact file also carries la_name and region_name, so it can be read on its own.
 
-## Tools
+## How `year` works
 
-- **Python (pandas)**: cleaning raw GOV.UK/ONS spreadsheets into long-format CSVs ([scripts/clean_data.py](scripts/clean_data.py))
-- **MySQL**: star schema, data import, analytical queries (joins, CTEs, window functions `LAG` / `FIRST_VALUE`, aggregation) and a reporting view
-- **Power BI**: data model, DAX measures and a 4-page interactive dashboard
+`year` is the year the figure is dated to, so the files line up:
 
-## Method
+- **Waiting list, stock and temporary accommodation:** a snapshot at 31 March of that year. For example, 2025 means 31 March 2025.
+- **Affordable supply and homelessness assessments:** the financial year that ends in March of that year. For example, 2025 means 2024-25. The `financial_year` column shows the label.
+- **Population:** the mid-year estimate for that year. For example, 2025 means mid-2025, which is the closest estimate to 31 March 2025.
 
-1. **Clean**: removed headers, notes and totals; converted suppressed markers (`..`, `[x]`) to blanks; mapped old council codes to 2025 boundaries (e.g. Cumbria, North Yorkshire, Somerset mergers); reshaped to one row per council per year, joined on ONS `la_code`.
-2. **SQL**: created a star schema (`dim_local_authority` + 5 fact tables), loaded the data, wrote one query per question, and built `vw_housing_pressure`, which joins everything and calculates rates (waiting per 1,000 people, homes delivered per 100 waiting, year-on-year change).
-3. **Power BI**: loaded the view output, added a year dimension, relationships and DAX measures (totals, rates, YoY %), and built four pages: Overview, Demand, Supply and Pressure.
+## Cleaning steps (Power Query)
 
-## Dashboard
+All steps were done manually in the Power Query editor (see `Powerbi/data_cleaning.pbix`, Applied Steps for each query). The clean CSVs were first generated with AI assistance, then rebuilt by hand and checked against the totals below.
 
-| Housing Overview | Housing Demand |
-|---|---|
-| ![](images/page1_overview.png) | ![](images/page2_demand.png) |
-| **Housing Supply** | **Housing Pressure** |
-| ![](images/page3_supply.png) | ![](images/page4_pressure.png) |
 
-## Key findings
+- Old council codes were mapped to 2025 councils using the lookup in Live Table 600. Districts that merged into new unitary councils were summed: Cumbria, North Yorkshire and Somerset in 2023, Buckinghamshire in 2020 and Northamptonshire in 2021. Barnsley and Sheffield were recoded in 2023 (E08000016 to E08000038, and E08000019 to E08000039).
+- The markers "..", "[x]" and "[c]" became blanks. They were not turned into zeros.
+- Header rows, notes, and England, region and county totals were removed.
+- Affordable supply counts **completions only**, not starts. London Affordable Rent is grouped with Affordable Rent. Shared Ownership, First Homes and other ownership products are grouped as affordable_ownership. A council with no completions in a year shows 0.
 
-1. **Demand is rising.** Households on waiting lists grew from **1.14M (2020) to 1.34M (2025), up 18%**. Lists grew in 200 of 296 councils.
-2. **Supply is not keeping pace.** In 2024-25 councils delivered about **3 new social or affordable rented homes for every 100 households waiting**. 133 of 285 councils (lists over 500) delivered fewer than 3.
-3. **London has the most pressure.** It has 37 households waiting per 1,000 people, three times the South East (12), and **6.4 per 1,000 in temporary accommodation**, against under 1.7 in every other region. Newham (41,223 waiting) and Brent have the largest demand–supply gaps.
-4. **Homelessness is rising faster than waiting lists.** Across 188 councils with complete data, temporary accommodation rose **69% from 2020 to 2025**, while waiting lists rose 13%. The sharpest rise came after 2023.
-5. **Yorkshire and the Humber and the North West deliver the least relative to demand** (1.7 and 2.3 homes per 100 waiting). The East of England delivers the most (5.5).
+## Checks
 
-## Recommendations
+England totals from the clean files match the published totals. For example, mid-2025 population is 58,834,812, and council-owned stock in 2024 is 1,574,439. Waiting lists total 1.34 million households in 2025 (1,340,401). Social stock in 2025 is 4,271,132, affordable completions in 2024-25 are 64,758, and in 2024-25 335,111 households were assessed as homeless, with 115,431 in temporary accommodation at 31 March 2025.
 
-1. Councils whose waiting lists have grown for several years in a row should investigate what is driving demand: affordability, evictions, or changes to who qualifies.
-2. Councils that deliver fewer than 3 rented homes per 100 households waiting should review their development pipelines and Section 106 affordable housing requirements.
-3. Councils with both high temporary accommodation and low supply, especially London boroughs, should align their homelessness prevention and housing supply strategies. Moving households out of temporary accommodation into settled homes also reduces costs.
+## Gaps and caveats (use these in your README Limitations section)
 
-## Limitations
-
-- Each council sets its own rules for who can join its housing register, so waiting list sizes are not strictly comparable between councils.
-- Sudden drops (e.g. Walsall in 2024) often reflect register reviews rather than reduced need.
-- Some councils did not submit homelessness returns in some years, so totals (especially London's temporary accommodation) are understated.
-- Telford and Wrekin has had no housing register since 2021, so it shows 0.
-- Stock figures are MHCLG estimates and are rounded.
-
-## Repository structure
-
-```
-data/raw/        original downloads (unedited)
-data/clean/      cleaned CSVs used in SQL
-scripts/         Python cleaning script
-sql/             MySQL scripts (00–03 setup, q1–q6 analysis)
-sql_sqlserver/   the same scripts for SQL Server
-powerbi/         housing_dashboard.pbix
-images/          dashboard screenshots
-```
-
-## How to reproduce
-
-1. Run `sql/00_create_database.sql` and `sql/01_create_tables.sql` in MySQL Workbench.
-2. Run `sql/02_import_data_no_files.sql` to load the data.
-3. Run `sql/03_vw_housing_pressure.sql`, then the `q1`–`q6` queries.
-4. Open `powerbi/housing_dashboard.pbix` in Power BI Desktop.
+1. **Homelessness:** some councils did not submit returns, or their figures were suppressed. Between 16 and 27 councils are blank each year for assessments, and between 11 and 21 for temporary accommodation. Brent, Camden, Croydon, Lewisham and Southwark are among the councils missing for 2024-25. As a result, England totals summed from councils are below the published England figure. The 2025-26 annual assessment file is not out yet, so 2026 has temporary accommodation only.
+2. **Waiting lists:** Canterbury and Telford and Wrekin are blank for 2024. Telford and Wrekin has had no housing register since March 2021, so it shows 0 from 2022. Exclude it from waiting list rankings. Where a council did not report, MHCLG carried forward its last figure. That is why some values repeat, for example Canterbury in 2022 and 2023. The Imputations sheet in Table 600 lists these cases. Each council sets its own rules for who can join the register, so waiting list sizes are not strictly comparable between councils. Epping Forest changed its definition from 2022-23 (see the notes sheet of Table 600).
+3. **Affordable supply 2025-26** is the latest release and may be revised.
+4. **Stock** figures are estimates, rounded by MHCLG, and should not be read as accurate to the last digit.
+5. Councils that merged in 2023 have no stock or waiting list figures of their own before that year. Their earlier figures are the sums of the districts they replaced.
