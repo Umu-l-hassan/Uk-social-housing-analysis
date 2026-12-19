@@ -1,4 +1,4 @@
-# Social Housing Demand and Supply Across English Councils
+# Social Housing Demand and Supply Across councils in England
 
 Analysis of social housing waiting lists, housing supply, population and homelessness across all 296 local authorities in England (2020–2025), using **MySQL** and **Power BI**.
 
